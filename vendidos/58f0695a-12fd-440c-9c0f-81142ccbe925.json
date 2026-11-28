@@ -1,0 +1,31 @@
+{
+  "device_id": "58f0695a-12fd-440c-9c0f-81142ccbe925",
+  "modelo": "iPhone 11",
+  "loja": "caxias-do-sul",
+  "vendido_em": "2026-11-28T17:53:37.126Z",
+  "estado": "pausado",
+  "aparelho": {
+    "id": "58f0695a-12fd-440c-9c0f-81142ccbe925",
+    "model": "iPhone 11",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "caxias-do-sul",
+    "sold_at": "2026-11-28T17:53:37.126Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/58f0695a-12fd-440c-9c0f-81142ccbe925/extra_1795550669492_1.jpg",
+        "photo_type": "extra_1795550669492_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/58f0695a-12fd-440c-9c0f-81142ccbe925/extra_1795550669492_2.jpg",
+        "photo_type": "extra_1795550669492_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/58f0695a-12fd-440c-9c0f-81142ccbe925/extra_1795550669492_3.jpg",
+        "photo_type": "extra_1795550669492_3"
+      }
+    ],
+    "teste": false
+  }
+}
