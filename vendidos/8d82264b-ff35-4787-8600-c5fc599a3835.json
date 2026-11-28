@@ -1,0 +1,31 @@
+{
+  "device_id": "8d82264b-ff35-4787-8600-c5fc599a3835",
+  "modelo": "iPhone 12 Pro",
+  "loja": "zona-sul",
+  "vendido_em": "2026-11-28T20:18:59.779Z",
+  "estado": "pausado",
+  "aparelho": {
+    "id": "8d82264b-ff35-4787-8600-c5fc599a3835",
+    "model": "iPhone 12 Pro",
+    "capacity": "256GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-sul",
+    "sold_at": "2026-11-28T20:18:59.779Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/8d82264b-ff35-4787-8600-c5fc599a3835/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/8d82264b-ff35-4787-8600-c5fc599a3835/back.jpeg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/8d82264b-ff35-4787-8600-c5fc599a3835/extra_1.jpeg",
+        "photo_type": "extra_1"
+      }
+    ],
+    "teste": false
+  }
+}
