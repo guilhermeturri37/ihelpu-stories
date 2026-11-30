@@ -3,7 +3,7 @@
   "modelo": "iPhone 16 Pro",
   "loja": "zona-norte",
   "vendido_em": "2026-11-30T19:01:37.622Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "62a91384-60bb-4d9d-943d-06c11e1c5f34",
     "model": "iPhone 16 Pro",
@@ -35,5 +35,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-11-30T19:02:01+00:00"
 }
