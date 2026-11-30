@@ -3,7 +3,7 @@
   "modelo": "iPhone 12 Pro",
   "loja": "zona-sul",
   "vendido_em": "2026-11-30T20:58:28.446Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "efd49f7b-45df-4d6a-877e-5409ac75a939",
     "model": "iPhone 12 Pro",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-11-30T20:59:28+00:00",
-  "foto": "iphone-12-pro-a.jpg"
+  "em": "2026-11-30T20:59:42+00:00",
+  "foto": "iphone-12-pro-a.jpg",
+  "story_id": "18141326587647370"
 }
