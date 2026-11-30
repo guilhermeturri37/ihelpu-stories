@@ -3,7 +3,7 @@
   "modelo": "iPhone XS Max",
   "loja": "zona-norte",
   "vendido_em": "2026-11-30T14:20:36.242Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "1be741cd-db19-4a5c-92c2-2d468497379f",
     "model": "iPhone XS Max",
@@ -35,5 +35,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-11-30T14:20:57+00:00"
 }
