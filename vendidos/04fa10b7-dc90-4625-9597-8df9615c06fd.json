@@ -3,7 +3,7 @@
   "modelo": "iPhone 16e",
   "loja": "zona-norte",
   "vendido_em": "2026-11-30T18:28:02.210Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "04fa10b7-dc90-4625-9597-8df9615c06fd",
     "model": "iPhone 16e",
@@ -27,5 +27,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-11-30T18:28:44+00:00"
 }
