@@ -3,7 +3,7 @@
   "modelo": "iPhone XR",
   "loja": "novo-hamburgo",
   "vendido_em": "2026-11-30T15:20:27.054Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "44951a0b-54d6-43dc-802b-eea8851d3526",
     "model": "iPhone XR",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-11-30T15:20:45+00:00"
 }
