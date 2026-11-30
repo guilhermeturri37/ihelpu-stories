@@ -14796,6 +14796,45 @@
       "em": "2026-11-30T11:34:27+00:00",
       "horario": 8,
       "foto": "iphone-11-a.jpg"
+    },
+    {
+      "instancia": "Caxias do Sul",
+      "device_id": "652583a5-dacf-47f6-8cec-73429c165245",
+      "modelo": "iPhone 13",
+      "em": "2026-11-30T11:34:51+00:00",
+      "horario": 8,
+      "foto": "iphone-13-e.jpg"
+    },
+    {
+      "instancia": "Caxias do Sul",
+      "device_id": "53294e94-8f61-43af-bf29-d881e523c0f7",
+      "modelo": "iPhone XS",
+      "em": "2026-11-30T11:34:51+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "Caxias do Sul",
+      "device_id": "7afd1c4b-46c9-4d9a-ab98-981795363a65",
+      "modelo": "iPhone 12",
+      "em": "2026-11-30T11:34:51+00:00",
+      "horario": 8,
+      "foto": "iphone-12-f.jpg"
+    },
+    {
+      "instancia": "Caxias do Sul",
+      "device_id": "75baab18-340e-4d2b-b8f1-afb32902c034",
+      "modelo": "iPhone 14 Pro Max",
+      "em": "2026-11-30T11:34:51+00:00",
+      "horario": 8,
+      "foto": "iphone-14-pro-max-a.jpg"
+    },
+    {
+      "instancia": "Caxias do Sul",
+      "device_id": "43077bd1-72e5-4dc0-bc56-4a9fd969dd95",
+      "modelo": "iPhone 11",
+      "em": "2026-11-30T11:34:51+00:00",
+      "horario": 8,
+      "foto": "iphone-11-b.jpg"
     }
   ]
 }
