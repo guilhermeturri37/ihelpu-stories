@@ -1,0 +1,39 @@
+{
+  "device_id": "b233510f-a9cb-4d2f-97a4-6afcf5818e09",
+  "modelo": "iPhone 14 Plus",
+  "loja": "canoas",
+  "vendido_em": "2026-11-30T18:31:42.240Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "b233510f-a9cb-4d2f-97a4-6afcf5818e09",
+    "model": "iPhone 14 Plus",
+    "capacity": "256GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "canoas",
+    "sold_at": "2026-11-30T18:31:42.240Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/e2a967bf-4475-4ef3-9599-baedc6fc70b2/b233510f-a9cb-4d2f-97a4-6afcf5818e09/front.jpg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/e2a967bf-4475-4ef3-9599-baedc6fc70b2/b233510f-a9cb-4d2f-97a4-6afcf5818e09/back.jpg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/e2a967bf-4475-4ef3-9599-baedc6fc70b2/b233510f-a9cb-4d2f-97a4-6afcf5818e09/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/e2a967bf-4475-4ef3-9599-baedc6fc70b2/b233510f-a9cb-4d2f-97a4-6afcf5818e09/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/e2a967bf-4475-4ef3-9599-baedc6fc70b2/b233510f-a9cb-4d2f-97a4-6afcf5818e09/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
