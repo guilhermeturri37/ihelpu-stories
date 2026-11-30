@@ -1,0 +1,31 @@
+{
+  "device_id": "4e5d1e17-1f5e-46cd-8b08-d5eb1cc38364",
+  "modelo": "iPhone XR",
+  "loja": "pelotas",
+  "vendido_em": "2026-11-30T20:58:33.379Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "4e5d1e17-1f5e-46cd-8b08-d5eb1cc38364",
+    "model": "iPhone XR",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-11-30T20:58:33.379Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/4e5d1e17-1f5e-46cd-8b08-d5eb1cc38364/extra_1795874330618_1.jpg",
+        "photo_type": "extra_1795874330618_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/4e5d1e17-1f5e-46cd-8b08-d5eb1cc38364/extra_1795874330618_2.jpg",
+        "photo_type": "extra_1795874330618_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/4e5d1e17-1f5e-46cd-8b08-d5eb1cc38364/extra_1795874330618_3.jpg",
+        "photo_type": "extra_1795874330618_3"
+      }
+    ],
+    "teste": false
+  }
+}
