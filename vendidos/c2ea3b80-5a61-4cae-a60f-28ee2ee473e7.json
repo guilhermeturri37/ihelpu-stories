@@ -3,7 +3,7 @@
   "modelo": "iPhone 16 Pro Max",
   "loja": "pelotas",
   "vendido_em": "2026-11-30T18:01:51.870Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "c2ea3b80-5a61-4cae-a60f-28ee2ee473e7",
     "model": "iPhone 16 Pro Max",
@@ -35,5 +35,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-11-30T18:02:08+00:00"
 }
