@@ -1,0 +1,31 @@
+{
+  "device_id": "23d00759-1515-41da-b028-928f68c69410",
+  "modelo": "iPhone 12 Pro",
+  "loja": "zona-norte",
+  "vendido_em": "2026-11-30T20:16:22.653Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "23d00759-1515-41da-b028-928f68c69410",
+    "model": "iPhone 12 Pro",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-11-30T20:16:22.653Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/23d00759-1515-41da-b028-928f68c69410/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/23d00759-1515-41da-b028-928f68c69410/extra_2.jpeg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/23d00759-1515-41da-b028-928f68c69410/extra_3.jpeg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
