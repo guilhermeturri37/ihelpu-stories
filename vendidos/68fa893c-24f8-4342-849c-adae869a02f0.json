@@ -1,0 +1,35 @@
+{
+  "device_id": "68fa893c-24f8-4342-849c-adae869a02f0",
+  "modelo": "iPhone 12",
+  "loja": "caxias-do-sul",
+  "vendido_em": "2026-11-30T19:34:06.928Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "68fa893c-24f8-4342-849c-adae869a02f0",
+    "model": "iPhone 12",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "caxias-do-sul",
+    "sold_at": "2026-11-30T19:34:06.928Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/aca7b561-0288-4b92-8718-e4ea701d1934/68fa893c-24f8-4342-849c-adae869a02f0/front.jpg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/aca7b561-0288-4b92-8718-e4ea701d1934/68fa893c-24f8-4342-849c-adae869a02f0/back.jpg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/68fa893c-24f8-4342-849c-adae869a02f0/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/68fa893c-24f8-4342-849c-adae869a02f0/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
