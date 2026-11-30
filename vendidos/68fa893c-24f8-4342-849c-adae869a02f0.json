@@ -3,7 +3,7 @@
   "modelo": "iPhone 12",
   "loja": "caxias-do-sul",
   "vendido_em": "2026-11-30T19:34:06.928Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "68fa893c-24f8-4342-849c-adae869a02f0",
     "model": "iPhone 12",
@@ -32,6 +32,7 @@
     ],
     "teste": false
   },
-  "em": "2026-11-30T19:34:25+00:00",
-  "foto": "iphone-12-e.jpg"
+  "em": "2026-11-30T19:34:40+00:00",
+  "foto": "iphone-12-e.jpg",
+  "story_id": "18441593533183003"
 }
