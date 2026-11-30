@@ -1,0 +1,39 @@
+{
+  "device_id": "62a91384-60bb-4d9d-943d-06c11e1c5f34",
+  "modelo": "iPhone 16 Pro",
+  "loja": "zona-norte",
+  "vendido_em": "2026-11-30T19:01:37.622Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "62a91384-60bb-4d9d-943d-06c11e1c5f34",
+    "model": "iPhone 16 Pro",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-11-30T19:01:37.622Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/62a91384-60bb-4d9d-943d-06c11e1c5f34/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/62a91384-60bb-4d9d-943d-06c11e1c5f34/extra_2.jpeg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/62a91384-60bb-4d9d-943d-06c11e1c5f34/extra_1795630790771_1.jpeg",
+        "photo_type": "extra_1795630790771_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/62a91384-60bb-4d9d-943d-06c11e1c5f34/extra_1795630790771_2.jpeg",
+        "photo_type": "extra_1795630790771_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/62a91384-60bb-4d9d-943d-06c11e1c5f34/extra_1795630790771_3.jpeg",
+        "photo_type": "extra_1795630790771_3"
+      }
+    ],
+    "teste": false
+  }
+}
