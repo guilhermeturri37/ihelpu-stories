@@ -1,0 +1,31 @@
+{
+  "device_id": "04fa10b7-dc90-4625-9597-8df9615c06fd",
+  "modelo": "iPhone 16e",
+  "loja": "zona-norte",
+  "vendido_em": "2026-11-30T18:28:02.210Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "04fa10b7-dc90-4625-9597-8df9615c06fd",
+    "model": "iPhone 16e",
+    "capacity": "256GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-11-30T18:28:02.210Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/04fa10b7-dc90-4625-9597-8df9615c06fd/extra_1795801098770_1.jpeg",
+        "photo_type": "extra_1795801098770_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/04fa10b7-dc90-4625-9597-8df9615c06fd/extra_1795801098770_2.jpeg",
+        "photo_type": "extra_1795801098770_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/04fa10b7-dc90-4625-9597-8df9615c06fd/extra_1795801098770_3.jpeg",
+        "photo_type": "extra_1795801098770_3"
+      }
+    ],
+    "teste": false
+  }
+}
