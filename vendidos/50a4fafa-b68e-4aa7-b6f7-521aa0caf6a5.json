@@ -1,0 +1,35 @@
+{
+  "device_id": "50a4fafa-b68e-4aa7-b6f7-521aa0caf6a5",
+  "modelo": "iPhone 17 Pro Max",
+  "loja": "zona-norte",
+  "vendido_em": "2026-11-30T20:50:03.563Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "50a4fafa-b68e-4aa7-b6f7-521aa0caf6a5",
+    "model": "iPhone 17 Pro Max",
+    "capacity": "256GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-11-30T20:50:03.563Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/34df91b4-a9bf-450a-a786-d137e9ebe718/50a4fafa-b68e-4aa7-b6f7-521aa0caf6a5/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/34df91b4-a9bf-450a-a786-d137e9ebe718/50a4fafa-b68e-4aa7-b6f7-521aa0caf6a5/back.jpeg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/50a4fafa-b68e-4aa7-b6f7-521aa0caf6a5/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/50a4fafa-b68e-4aa7-b6f7-521aa0caf6a5/extra_2.jpeg",
+        "photo_type": "extra_2"
+      }
+    ],
+    "teste": false
+  }
+}
