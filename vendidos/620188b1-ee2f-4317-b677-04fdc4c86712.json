@@ -1,0 +1,27 @@
+{
+  "device_id": "620188b1-ee2f-4317-b677-04fdc4c86712",
+  "modelo": "iPhone 11",
+  "loja": "sao-leopoldo",
+  "vendido_em": "2026-11-30T14:52:13.657Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "620188b1-ee2f-4317-b677-04fdc4c86712",
+    "model": "iPhone 11",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "sao-leopoldo",
+    "sold_at": "2026-11-30T14:52:13.657Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/97524570-87d0-4162-8c40-a2162fa87875/620188b1-ee2f-4317-b677-04fdc4c86712/back.jpeg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a57d5dfd-2f07-4dac-93be-876f00e5c637/620188b1-ee2f-4317-b677-04fdc4c86712/extra_1795543579671_1.jpeg",
+        "photo_type": "extra_1795543579671_1"
+      }
+    ],
+    "teste": false
+  }
+}
