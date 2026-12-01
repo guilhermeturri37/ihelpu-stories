@@ -1,0 +1,27 @@
+{
+  "device_id": "452d3b7b-a118-48ce-bc90-a4d8f318ce0b",
+  "modelo": "iPhone XR",
+  "loja": "canoas",
+  "vendido_em": "2026-12-01T13:43:04.719Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "452d3b7b-a118-48ce-bc90-a4d8f318ce0b",
+    "model": "iPhone XR",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "canoas",
+    "sold_at": "2026-12-01T13:43:04.719Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a5026a98-fc0f-4b8d-8747-902793f512e5/452d3b7b-a118-48ce-bc90-a4d8f318ce0b/front.jpg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a5026a98-fc0f-4b8d-8747-902793f512e5/452d3b7b-a118-48ce-bc90-a4d8f318ce0b/back.jpg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
