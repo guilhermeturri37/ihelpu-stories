@@ -3,7 +3,7 @@
   "modelo": "iPhone 16e",
   "loja": "trend",
   "vendido_em": "2026-12-01T13:24:16.164Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "19101e8c-8153-4972-9a36-1925b670f5a9",
     "model": "iPhone 16e",
@@ -27,5 +27,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-01T13:25:19+00:00"
 }
