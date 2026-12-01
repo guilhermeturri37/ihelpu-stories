@@ -3,7 +3,7 @@
   "modelo": "iPhone 11",
   "loja": "zona-norte",
   "vendido_em": "2026-12-01T19:44:49.484Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "69942637-a2be-4810-95d1-abfee1d224ff",
     "model": "iPhone 11",
@@ -23,5 +23,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-01T19:45:21+00:00",
+  "foto": "iphone-11-b.jpg"
 }
