@@ -1,0 +1,31 @@
+{
+  "device_id": "f81402b0-d1ae-4fb6-a9af-e6f57e8045ff",
+  "modelo": "iPhone 17 Pro Max",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-01T14:01:11.498Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "f81402b0-d1ae-4fb6-a9af-e6f57e8045ff",
+    "model": "iPhone 17 Pro Max",
+    "capacity": "512GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-01T14:01:11.498Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/f81402b0-d1ae-4fb6-a9af-e6f57e8045ff/extra_1795698553861_1.jpg",
+        "photo_type": "extra_1795698553861_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/f81402b0-d1ae-4fb6-a9af-e6f57e8045ff/extra_1795698553861_2.jpg",
+        "photo_type": "extra_1795698553861_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/f81402b0-d1ae-4fb6-a9af-e6f57e8045ff/extra_1795698553861_3.jpg",
+        "photo_type": "extra_1795698553861_3"
+      }
+    ],
+    "teste": false
+  }
+}
