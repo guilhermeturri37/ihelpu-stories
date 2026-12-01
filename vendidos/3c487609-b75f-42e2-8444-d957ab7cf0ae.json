@@ -3,7 +3,7 @@
   "modelo": "iPhone XR",
   "loja": "zona-sul",
   "vendido_em": "2026-12-01T01:38:07.314Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "3c487609-b75f-42e2-8444-d957ab7cf0ae",
     "model": "iPhone XR",
@@ -28,5 +28,6 @@
     ],
     "teste": false
   },
-  "em": "2026-12-01T11:05:35+00:00"
+  "em": "2026-12-01T11:05:44+00:00",
+  "story_id": "18002095527045493"
 }
