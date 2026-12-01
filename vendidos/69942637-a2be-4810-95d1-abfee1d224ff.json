@@ -1,0 +1,27 @@
+{
+  "device_id": "69942637-a2be-4810-95d1-abfee1d224ff",
+  "modelo": "iPhone 11",
+  "loja": "zona-norte",
+  "vendido_em": "2026-12-01T19:44:49.484Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "69942637-a2be-4810-95d1-abfee1d224ff",
+    "model": "iPhone 11",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-12-01T19:44:49.484Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/7f8d34f2-e274-49ac-9f51-e751ef31cfc2/69942637-a2be-4810-95d1-abfee1d224ff/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/7f8d34f2-e274-49ac-9f51-e751ef31cfc2/69942637-a2be-4810-95d1-abfee1d224ff/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
