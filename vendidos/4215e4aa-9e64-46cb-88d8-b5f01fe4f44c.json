@@ -3,7 +3,7 @@
   "modelo": "iPhone 15 Pro",
   "loja": "sao-leopoldo",
   "vendido_em": "2026-12-01T16:29:19.933Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "4215e4aa-9e64-46cb-88d8-b5f01fe4f44c",
     "model": "iPhone 15 Pro",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-01T16:29:40+00:00",
-  "foto": "iphone-15-pro-a.jpg"
+  "em": "2026-12-01T16:29:54+00:00",
+  "foto": "iphone-15-pro-a.jpg",
+  "story_id": "18022313354953178"
 }
