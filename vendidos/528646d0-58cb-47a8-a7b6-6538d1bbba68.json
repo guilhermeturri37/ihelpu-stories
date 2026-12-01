@@ -3,7 +3,7 @@
   "modelo": "iPhone 14",
   "loja": "trend",
   "vendido_em": "2026-12-01T20:45:35.010Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "528646d0-58cb-47a8-a7b6-6538d1bbba68",
     "model": "iPhone 14",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-01T20:45:53+00:00",
-  "foto": "iphone-14-b.jpg"
+  "em": "2026-12-01T20:46:03+00:00",
+  "foto": "iphone-14-b.jpg",
+  "story_id": "17958727791314731"
 }
