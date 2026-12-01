@@ -3,7 +3,7 @@
   "modelo": "iPhone XR",
   "loja": "canoas",
   "vendido_em": "2026-12-01T13:43:04.719Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "452d3b7b-a118-48ce-bc90-a4d8f318ce0b",
     "model": "iPhone XR",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-01T13:43:33+00:00"
 }
