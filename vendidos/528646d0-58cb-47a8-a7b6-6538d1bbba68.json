@@ -1,0 +1,27 @@
+{
+  "device_id": "528646d0-58cb-47a8-a7b6-6538d1bbba68",
+  "modelo": "iPhone 14",
+  "loja": "trend",
+  "vendido_em": "2026-12-01T20:45:35.010Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "528646d0-58cb-47a8-a7b6-6538d1bbba68",
+    "model": "iPhone 14",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "trend",
+    "sold_at": "2026-12-01T20:45:35.010Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a705baa2-f298-4821-a5b5-0e854f7db85a/528646d0-58cb-47a8-a7b6-6538d1bbba68/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a705baa2-f298-4821-a5b5-0e854f7db85a/528646d0-58cb-47a8-a7b6-6538d1bbba68/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
