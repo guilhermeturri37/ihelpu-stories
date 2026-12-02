@@ -3,7 +3,7 @@
   "modelo": "iPhone SE (2ª geração)",
   "loja": "pelotas",
   "vendido_em": "2026-12-02T19:57:55.473Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "fdd24794-6c7d-4a2c-a8ad-fde88c97093a",
     "model": "iPhone SE (2ª geração)",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-02T19:58:29+00:00"
 }
