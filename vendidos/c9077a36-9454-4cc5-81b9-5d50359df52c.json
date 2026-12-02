@@ -1,0 +1,31 @@
+{
+  "device_id": "c9077a36-9454-4cc5-81b9-5d50359df52c",
+  "modelo": "iPhone 11",
+  "loja": "trend",
+  "vendido_em": "2026-12-02T17:37:56.692Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "c9077a36-9454-4cc5-81b9-5d50359df52c",
+    "model": "iPhone 11",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "trend",
+    "sold_at": "2026-12-02T17:37:56.692Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/c9077a36-9454-4cc5-81b9-5d50359df52c/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/c9077a36-9454-4cc5-81b9-5d50359df52c/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/c9077a36-9454-4cc5-81b9-5d50359df52c/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
