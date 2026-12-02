@@ -3,7 +3,7 @@
   "modelo": "iPhone 11",
   "loja": "trend",
   "vendido_em": "2026-12-02T15:24:30.634Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "5bd7232c-f7e1-444a-be7d-ccb6866e5bf6",
     "model": "iPhone 11",
@@ -27,5 +27,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-02T15:25:01+00:00",
+  "foto": "iphone-11-c.jpg"
 }
