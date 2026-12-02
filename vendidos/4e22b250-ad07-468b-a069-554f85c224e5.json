@@ -1,0 +1,27 @@
+{
+  "device_id": "4e22b250-ad07-468b-a069-554f85c224e5",
+  "modelo": "iPhone 12",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-02T19:27:45.570Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "4e22b250-ad07-468b-a069-554f85c224e5",
+    "model": "iPhone 12",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-02T19:27:45.570Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/4e22b250-ad07-468b-a069-554f85c224e5/extra_1794503219067_1.jpg",
+        "photo_type": "extra_1794503219067_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/4e22b250-ad07-468b-a069-554f85c224e5/extra_1794503219067_2.jpg",
+        "photo_type": "extra_1794503219067_2"
+      }
+    ],
+    "teste": false
+  }
+}
