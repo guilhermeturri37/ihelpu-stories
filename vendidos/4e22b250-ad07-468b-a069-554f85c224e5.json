@@ -3,7 +3,7 @@
   "modelo": "iPhone 12",
   "loja": "pelotas",
   "vendido_em": "2026-12-02T19:27:45.570Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "4e22b250-ad07-468b-a069-554f85c224e5",
     "model": "iPhone 12",
@@ -23,5 +23,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-02T19:28:16+00:00",
+  "foto": "iphone-12-f.jpg"
 }
