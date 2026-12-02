@@ -1,0 +1,27 @@
+{
+  "device_id": "fdd24794-6c7d-4a2c-a8ad-fde88c97093a",
+  "modelo": "iPhone SE (2ª geração)",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-02T19:57:55.473Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "fdd24794-6c7d-4a2c-a8ad-fde88c97093a",
+    "model": "iPhone SE (2ª geração)",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-02T19:57:55.473Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/fdd24794-6c7d-4a2c-a8ad-fde88c97093a/extra_1795885980777_1.jpg",
+        "photo_type": "extra_1795885980777_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/fdd24794-6c7d-4a2c-a8ad-fde88c97093a/extra_1795885980777_2.jpg",
+        "photo_type": "extra_1795885980777_2"
+      }
+    ],
+    "teste": false
+  }
+}
