@@ -15926,6 +15926,44 @@
       "modelo": "iPhone SE (2ª geração)",
       "em": "2026-12-03T11:34:27+00:00",
       "horario": 8
+    },
+    {
+      "instancia": "Caxias do Sul",
+      "device_id": "652583a5-dacf-47f6-8cec-73429c165245",
+      "modelo": "iPhone 13",
+      "em": "2026-12-03T11:34:50+00:00",
+      "horario": 8,
+      "foto": "iphone-13-a.jpg"
+    },
+    {
+      "instancia": "Caxias do Sul",
+      "device_id": "60c9b0ac-907e-424f-9873-fe4aa9ca48f9",
+      "modelo": "iPhone 8",
+      "em": "2026-12-03T11:34:50+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "Caxias do Sul",
+      "device_id": "53294e94-8f61-43af-bf29-d881e523c0f7",
+      "modelo": "iPhone XS",
+      "em": "2026-12-03T11:34:50+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "Caxias do Sul",
+      "device_id": "75baab18-340e-4d2b-b8f1-afb32902c034",
+      "modelo": "iPhone 14 Pro Max",
+      "em": "2026-12-03T11:34:50+00:00",
+      "horario": 8,
+      "foto": "iphone-14-pro-max-a.jpg"
+    },
+    {
+      "instancia": "Caxias do Sul",
+      "device_id": "7afd1c4b-46c9-4d9a-ab98-981795363a65",
+      "modelo": "iPhone 12",
+      "em": "2026-12-03T11:34:50+00:00",
+      "horario": 8,
+      "foto": "iphone-12-e.jpg"
     }
   ]
 }
