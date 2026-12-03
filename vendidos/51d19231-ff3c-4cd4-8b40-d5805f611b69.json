@@ -1,0 +1,27 @@
+{
+  "device_id": "51d19231-ff3c-4cd4-8b40-d5805f611b69",
+  "modelo": "iPhone 17 Pro Max",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-03T18:15:00.460Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "51d19231-ff3c-4cd4-8b40-d5805f611b69",
+    "model": "iPhone 17 Pro Max",
+    "capacity": "256GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-03T18:15:00.460Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/3c7eea70-6029-47ff-bc75-46dd1d110cca/51d19231-ff3c-4cd4-8b40-d5805f611b69/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/3c7eea70-6029-47ff-bc75-46dd1d110cca/51d19231-ff3c-4cd4-8b40-d5805f611b69/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
