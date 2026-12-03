@@ -1,0 +1,27 @@
+{
+  "device_id": "ca80100d-ea5e-4ebb-a449-2c52a1488a8e",
+  "modelo": "iPhone XR",
+  "loja": "zona-norte",
+  "vendido_em": "2026-12-03T13:26:20.645Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "ca80100d-ea5e-4ebb-a449-2c52a1488a8e",
+    "model": "iPhone XR",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-12-03T13:26:20.645Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8408bb9e-0736-4200-ba42-6922b81ee1c0/ca80100d-ea5e-4ebb-a449-2c52a1488a8e/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8408bb9e-0736-4200-ba42-6922b81ee1c0/ca80100d-ea5e-4ebb-a449-2c52a1488a8e/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
