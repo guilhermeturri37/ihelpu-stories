@@ -3,7 +3,7 @@
   "modelo": "iPhone 15",
   "loja": "zona-sul",
   "vendido_em": "2026-12-03T13:50:57.400Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "319545ab-350b-4f00-8485-03a53f523e6b",
     "model": "iPhone 15",
@@ -27,5 +27,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-03T13:51:18+00:00",
+  "foto": "iphone-15-b.jpg"
 }
