@@ -3,7 +3,7 @@
   "modelo": "iPhone 17 Pro Max",
   "loja": "pelotas",
   "vendido_em": "2026-12-03T18:15:00.460Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "51d19231-ff3c-4cd4-8b40-d5805f611b69",
     "model": "iPhone 17 Pro Max",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-03T18:15:46+00:00",
-  "foto": "iphone-17-pro-max-a.jpg"
+  "em": "2026-12-03T18:15:56+00:00",
+  "foto": "iphone-17-pro-max-a.jpg",
+  "story_id": "18415440580091417"
 }
