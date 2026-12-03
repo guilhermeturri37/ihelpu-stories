@@ -3,7 +3,7 @@
   "modelo": "iPhone XR",
   "loja": "zona-norte",
   "vendido_em": "2026-12-03T13:26:20.645Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "ca80100d-ea5e-4ebb-a449-2c52a1488a8e",
     "model": "iPhone XR",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-03T13:27:01+00:00"
 }
