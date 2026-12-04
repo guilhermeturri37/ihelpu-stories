@@ -1,0 +1,31 @@
+{
+  "device_id": "9033ee87-e29e-4980-b32c-f1d08784b74d",
+  "modelo": "iPhone 15",
+  "loja": "canoas",
+  "vendido_em": "2026-12-04T17:46:44.561Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "9033ee87-e29e-4980-b32c-f1d08784b74d",
+    "model": "iPhone 15",
+    "capacity": "256GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "canoas",
+    "sold_at": "2026-12-04T17:46:44.561Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/e2a967bf-4475-4ef3-9599-baedc6fc70b2/9033ee87-e29e-4980-b32c-f1d08784b74d/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/e2a967bf-4475-4ef3-9599-baedc6fc70b2/9033ee87-e29e-4980-b32c-f1d08784b74d/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/e2a967bf-4475-4ef3-9599-baedc6fc70b2/9033ee87-e29e-4980-b32c-f1d08784b74d/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
