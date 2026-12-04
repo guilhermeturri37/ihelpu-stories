@@ -3,7 +3,7 @@
   "modelo": "iPhone 13",
   "loja": "pelotas",
   "vendido_em": "2026-12-04T14:47:37.515Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "935c636d-6adb-4891-9798-f1de0cbf22c8",
     "model": "iPhone 13",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-04T14:48:01+00:00",
-  "foto": "iphone-13-d.jpg"
+  "em": "2026-12-04T14:48:10+00:00",
+  "foto": "iphone-13-d.jpg",
+  "story_id": "17913902787317793"
 }
