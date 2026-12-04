@@ -3,7 +3,7 @@
   "modelo": "iPhone 15",
   "loja": "trend",
   "vendido_em": "2026-12-04T15:25:59.418Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "36a9f18b-246c-424f-87f8-c14cd4d6b129",
     "model": "iPhone 15",
@@ -27,5 +27,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-04T15:26:15+00:00",
+  "foto": "iphone-15-a.jpg"
 }
