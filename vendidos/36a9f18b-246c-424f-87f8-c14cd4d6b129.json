@@ -1,0 +1,31 @@
+{
+  "device_id": "36a9f18b-246c-424f-87f8-c14cd4d6b129",
+  "modelo": "iPhone 15",
+  "loja": "trend",
+  "vendido_em": "2026-12-04T15:25:59.418Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "36a9f18b-246c-424f-87f8-c14cd4d6b129",
+    "model": "iPhone 15",
+    "capacity": "256GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "trend",
+    "sold_at": "2026-12-04T15:25:59.418Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/36a9f18b-246c-424f-87f8-c14cd4d6b129/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/36a9f18b-246c-424f-87f8-c14cd4d6b129/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/36a9f18b-246c-424f-87f8-c14cd4d6b129/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
