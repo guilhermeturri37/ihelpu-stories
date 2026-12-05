@@ -1,0 +1,27 @@
+{
+  "device_id": "46582725-c190-444f-9b47-52d3620dfb15",
+  "modelo": "iPhone XR",
+  "loja": "zona-sul",
+  "vendido_em": "2026-12-05T01:45:25.195Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "46582725-c190-444f-9b47-52d3620dfb15",
+    "model": "iPhone XR",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-sul",
+    "sold_at": "2026-12-05T01:45:25.195Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/4929a082-dd10-4c1b-ac63-fdf74cfad73f/46582725-c190-444f-9b47-52d3620dfb15/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/4929a082-dd10-4c1b-ac63-fdf74cfad73f/46582725-c190-444f-9b47-52d3620dfb15/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
