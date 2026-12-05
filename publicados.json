@@ -2288,10 +2288,9 @@
     {
       "device_id": "406a2e4a-907e-447b-b9af-d86b8ec21c5f",
       "modelo": "iPhone 8",
-      "story_id": null,
-      "em": "2026-12-05T13:03:07+00:00",
-      "horario": 10,
-      "estado": "publicando"
+      "story_id": "17922571011495278",
+      "em": "2026-12-05T13:03:18+00:00",
+      "horario": 10
     }
   ]
 }
