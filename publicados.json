@@ -2277,6 +2277,14 @@
       "em": "2026-12-04T15:00:51+00:00",
       "horario": 12,
       "foto": "iphone-11-d.jpg"
+    },
+    {
+      "device_id": "72b22dc2-bf4d-4b1a-89f7-97f9b0538fb4",
+      "modelo": "iPhone 17e",
+      "story_id": null,
+      "em": "2026-12-05T11:00:59+00:00",
+      "horario": 8,
+      "estado": "publicando"
     }
   ]
 }
