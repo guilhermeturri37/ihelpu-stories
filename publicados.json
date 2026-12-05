@@ -2281,10 +2281,9 @@
     {
       "device_id": "72b22dc2-bf4d-4b1a-89f7-97f9b0538fb4",
       "modelo": "iPhone 17e",
-      "story_id": null,
-      "em": "2026-12-05T11:00:59+00:00",
-      "horario": 8,
-      "estado": "publicando"
+      "story_id": "18151211377583681",
+      "em": "2026-12-05T11:01:08+00:00",
+      "horario": 8
     }
   ]
 }
