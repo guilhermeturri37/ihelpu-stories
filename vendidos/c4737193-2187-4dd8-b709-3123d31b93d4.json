@@ -1,0 +1,31 @@
+{
+  "device_id": "c4737193-2187-4dd8-b709-3123d31b93d4",
+  "modelo": "iPhone 11",
+  "loja": "caxias-do-sul",
+  "vendido_em": "2026-12-05T19:04:25.739Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "c4737193-2187-4dd8-b709-3123d31b93d4",
+    "model": "iPhone 11",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "caxias-do-sul",
+    "sold_at": "2026-12-05T19:04:25.739Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/c4737193-2187-4dd8-b709-3123d31b93d4/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/c4737193-2187-4dd8-b709-3123d31b93d4/extra_2.jpeg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/c4737193-2187-4dd8-b709-3123d31b93d4/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
