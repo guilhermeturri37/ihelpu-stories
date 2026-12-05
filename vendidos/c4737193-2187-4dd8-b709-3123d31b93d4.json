@@ -3,7 +3,7 @@
   "modelo": "iPhone 11",
   "loja": "caxias-do-sul",
   "vendido_em": "2026-12-05T19:04:25.739Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "c4737193-2187-4dd8-b709-3123d31b93d4",
     "model": "iPhone 11",
@@ -28,6 +28,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-05T19:04:48+00:00",
-  "foto": "iphone-11-f.jpg"
+  "em": "2026-12-05T19:04:57+00:00",
+  "foto": "iphone-11-f.jpg",
+  "story_id": "17916236676591960"
 }
