@@ -1,0 +1,31 @@
+{
+  "device_id": "88f3706e-4caa-4c41-b007-76a305ba8950",
+  "modelo": "iPhone 16e",
+  "loja": "zona-sul",
+  "vendido_em": "2026-12-07T20:03:35.019Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "88f3706e-4caa-4c41-b007-76a305ba8950",
+    "model": "iPhone 16e",
+    "capacity": "256GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-sul",
+    "sold_at": "2026-12-07T20:03:35.019Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/88f3706e-4caa-4c41-b007-76a305ba8950/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/88f3706e-4caa-4c41-b007-76a305ba8950/extra_2.jpeg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/88f3706e-4caa-4c41-b007-76a305ba8950/extra_3.jpeg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
