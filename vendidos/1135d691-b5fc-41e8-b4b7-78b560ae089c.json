@@ -1,0 +1,27 @@
+{
+  "device_id": "1135d691-b5fc-41e8-b4b7-78b560ae089c",
+  "modelo": "iPhone SE (2ª geração)",
+  "loja": "novo-hamburgo",
+  "vendido_em": "2026-12-07T13:24:30.989Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "1135d691-b5fc-41e8-b4b7-78b560ae089c",
+    "model": "iPhone SE (2ª geração)",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "novo-hamburgo",
+    "sold_at": "2026-12-07T13:24:30.989Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/42d76304-877a-40ce-8d39-a6dfcba6233d/1135d691-b5fc-41e8-b4b7-78b560ae089c/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/42d76304-877a-40ce-8d39-a6dfcba6233d/1135d691-b5fc-41e8-b4b7-78b560ae089c/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
