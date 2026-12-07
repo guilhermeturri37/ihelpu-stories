@@ -16907,6 +16907,44 @@
       "em": "2026-12-07T11:33:00+00:00",
       "horario": 8,
       "foto": "iphone-14-pro-max-a.jpg"
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "b2b65be3-5fbd-4e47-997d-5dfd46f98003",
+      "modelo": "iPhone 12 Pro",
+      "em": "2026-12-07T11:33:23+00:00",
+      "horario": 8,
+      "foto": "iphone-12-pro-a.jpg"
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "8c90a477-9954-4f16-a90b-24c4c2b9ca53",
+      "modelo": "iPhone 14 Pro Max",
+      "em": "2026-12-07T11:33:23+00:00",
+      "horario": 8,
+      "foto": "iphone-14-pro-max-a.jpg"
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "d1925301-4ad6-4b33-a606-64f2a8d56d5e",
+      "modelo": "iPhone XS",
+      "em": "2026-12-07T11:33:23+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "4704c0ba-19cc-4b92-98ad-50c2ad75cc55",
+      "modelo": "iPhone 11",
+      "em": "2026-12-07T11:33:23+00:00",
+      "horario": 8,
+      "foto": "iphone-11-g.jpg"
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "0ff91391-2693-4a45-8e24-77cf226ed2f6",
+      "modelo": "iPhone 13 Pro Max",
+      "em": "2026-12-07T11:33:23+00:00",
+      "horario": 8
     }
   ]
 }
