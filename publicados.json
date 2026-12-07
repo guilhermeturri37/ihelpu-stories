@@ -2309,10 +2309,9 @@
     {
       "device_id": "2543fd97-a9b8-496b-880c-3d7fced312e9",
       "modelo": "iPhone 12",
-      "story_id": null,
-      "em": "2026-12-07T13:00:36+00:00",
+      "story_id": "18149380894584798",
+      "em": "2026-12-07T13:00:48+00:00",
       "horario": 10,
-      "estado": "publicando",
       "foto": "iphone-12-f.jpg"
     }
   ]
