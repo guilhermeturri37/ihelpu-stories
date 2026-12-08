@@ -3,7 +3,7 @@
   "modelo": "iPhone 11",
   "loja": "pelotas",
   "vendido_em": "2026-12-08T20:20:34.578Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "ae64ffd4-6001-4931-9e98-129413f50bf2",
     "model": "iPhone 11",
@@ -20,6 +20,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-08T20:21:14+00:00",
-  "foto": "iphone-11-c.jpg"
+  "em": "2026-12-08T20:21:30+00:00",
+  "foto": "iphone-11-c.jpg",
+  "story_id": "18137488435778558"
 }
