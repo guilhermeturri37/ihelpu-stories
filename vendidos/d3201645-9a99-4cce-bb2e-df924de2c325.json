@@ -1,0 +1,27 @@
+{
+  "device_id": "d3201645-9a99-4cce-bb2e-df924de2c325",
+  "modelo": "iPhone XR",
+  "loja": "sao-leopoldo",
+  "vendido_em": "2026-12-08T16:06:33.536Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "d3201645-9a99-4cce-bb2e-df924de2c325",
+    "model": "iPhone XR",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "sao-leopoldo",
+    "sold_at": "2026-12-08T16:06:33.536Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/9abc9bc8-82fe-4e33-a18a-ae0f77bba9da/d3201645-9a99-4cce-bb2e-df924de2c325/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/9abc9bc8-82fe-4e33-a18a-ae0f77bba9da/d3201645-9a99-4cce-bb2e-df924de2c325/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
