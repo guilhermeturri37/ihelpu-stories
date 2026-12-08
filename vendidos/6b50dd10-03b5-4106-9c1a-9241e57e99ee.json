@@ -1,0 +1,31 @@
+{
+  "device_id": "6b50dd10-03b5-4106-9c1a-9241e57e99ee",
+  "modelo": "iPhone 11 Pro",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-08T17:59:49.275Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "6b50dd10-03b5-4106-9c1a-9241e57e99ee",
+    "model": "iPhone 11 Pro",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-08T17:59:49.275Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/6b50dd10-03b5-4106-9c1a-9241e57e99ee/extra_1796229556455_1.jpg",
+        "photo_type": "extra_1796229556455_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/6b50dd10-03b5-4106-9c1a-9241e57e99ee/extra_1796229556455_2.jpg",
+        "photo_type": "extra_1796229556455_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/6b50dd10-03b5-4106-9c1a-9241e57e99ee/extra_1796229556455_3.jpg",
+        "photo_type": "extra_1796229556455_3"
+      }
+    ],
+    "teste": false
+  }
+}
