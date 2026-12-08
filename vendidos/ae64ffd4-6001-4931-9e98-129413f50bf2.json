@@ -1,0 +1,23 @@
+{
+  "device_id": "ae64ffd4-6001-4931-9e98-129413f50bf2",
+  "modelo": "iPhone 11",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-08T20:20:34.578Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "ae64ffd4-6001-4931-9e98-129413f50bf2",
+    "model": "iPhone 11",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-08T20:20:34.578Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/ae64ffd4-6001-4931-9e98-129413f50bf2/extra_1796760900640_1.jpg",
+        "photo_type": "extra_1796760900640_1"
+      }
+    ],
+    "teste": false
+  }
+}
