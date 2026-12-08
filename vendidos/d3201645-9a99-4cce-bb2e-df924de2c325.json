@@ -3,7 +3,7 @@
   "modelo": "iPhone XR",
   "loja": "sao-leopoldo",
   "vendido_em": "2026-12-08T16:06:33.536Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "d3201645-9a99-4cce-bb2e-df924de2c325",
     "model": "iPhone XR",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-08T16:07:16+00:00"
 }
