@@ -1,0 +1,31 @@
+{
+  "device_id": "57da38ca-5e1e-4336-bfb1-80e2247a1619",
+  "modelo": "iPhone 13 Pro",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-08T17:11:25.889Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "57da38ca-5e1e-4336-bfb1-80e2247a1619",
+    "model": "iPhone 13 Pro",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-08T17:11:25.889Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/57da38ca-5e1e-4336-bfb1-80e2247a1619/extra_1795869696328_1.jpg",
+        "photo_type": "extra_1795869696328_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/57da38ca-5e1e-4336-bfb1-80e2247a1619/extra_1795869696328_2.jpg",
+        "photo_type": "extra_1795869696328_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/57da38ca-5e1e-4336-bfb1-80e2247a1619/extra_1795869696328_3.jpg",
+        "photo_type": "extra_1795869696328_3"
+      }
+    ],
+    "teste": false
+  }
+}
