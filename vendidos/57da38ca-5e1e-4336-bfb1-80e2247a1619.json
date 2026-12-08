@@ -3,7 +3,7 @@
   "modelo": "iPhone 13 Pro",
   "loja": "pelotas",
   "vendido_em": "2026-12-08T17:11:25.889Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "57da38ca-5e1e-4336-bfb1-80e2247a1619",
     "model": "iPhone 13 Pro",
@@ -27,5 +27,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-08T17:12:12+00:00"
 }
