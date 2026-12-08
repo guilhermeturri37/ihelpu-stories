@@ -17166,6 +17166,42 @@
       "modelo": "iPhone 11 Pro",
       "em": "2026-12-07T11:36:03+00:00",
       "horario": 8
+    },
+    {
+      "instancia": "SAO LEOPOLDO 2",
+      "device_id": "a28dac55-e97a-4fe9-aac9-2fb453cfdff0",
+      "modelo": "iPhone 13",
+      "em": "2026-12-08T11:32:40+00:00",
+      "horario": 8,
+      "foto": "iphone-13-f.jpg"
+    },
+    {
+      "instancia": "SAO LEOPOLDO 2",
+      "device_id": "d3201645-9a99-4cce-bb2e-df924de2c325",
+      "modelo": "iPhone XR",
+      "em": "2026-12-08T11:32:40+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "SAO LEOPOLDO 2",
+      "device_id": "2735b651-bc8f-4fbc-aeb6-605244ccf294",
+      "modelo": "iPhone XS",
+      "em": "2026-12-08T11:32:40+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "SAO LEOPOLDO 2",
+      "device_id": "406a2e4a-907e-447b-b9af-d86b8ec21c5f",
+      "modelo": "iPhone 8",
+      "em": "2026-12-08T11:32:40+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "SAO LEOPOLDO 2",
+      "device_id": "ad8e75b1-11eb-45c5-bc51-face062cc701",
+      "modelo": "iPhone 13 Pro Max",
+      "em": "2026-12-08T11:32:40+00:00",
+      "horario": 8
     }
   ]
 }
