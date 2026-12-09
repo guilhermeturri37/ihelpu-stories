@@ -1,0 +1,27 @@
+{
+  "device_id": "255e89aa-e327-4f58-b35a-34caa85b562a",
+  "modelo": "iPhone 12",
+  "loja": "zona-norte",
+  "vendido_em": "2026-12-09T19:29:15.120Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "255e89aa-e327-4f58-b35a-34caa85b562a",
+    "model": "iPhone 12",
+    "capacity": "128GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-12-09T19:29:15.120Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/2809d5ef-e6b4-4462-a8b3-ea34f139139c/255e89aa-e327-4f58-b35a-34caa85b562a/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/2809d5ef-e6b4-4462-a8b3-ea34f139139c/255e89aa-e327-4f58-b35a-34caa85b562a/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
