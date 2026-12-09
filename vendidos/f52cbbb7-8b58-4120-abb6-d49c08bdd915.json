@@ -3,7 +3,7 @@
   "modelo": "iPhone 12",
   "loja": "zona-sul",
   "vendido_em": "2026-12-09T13:04:03.310Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "f52cbbb7-8b58-4120-abb6-d49c08bdd915",
     "model": "iPhone 12",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-09T13:04:24+00:00",
-  "foto": "iphone-12-g.jpg"
+  "em": "2026-12-09T13:04:36+00:00",
+  "foto": "iphone-12-g.jpg",
+  "story_id": "18136060195685944"
 }
