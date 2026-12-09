@@ -1,0 +1,27 @@
+{
+  "device_id": "f52cbbb7-8b58-4120-abb6-d49c08bdd915",
+  "modelo": "iPhone 12",
+  "loja": "zona-sul",
+  "vendido_em": "2026-12-09T13:04:03.310Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "f52cbbb7-8b58-4120-abb6-d49c08bdd915",
+    "model": "iPhone 12",
+    "capacity": "64GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "zona-sul",
+    "sold_at": "2026-12-09T13:04:03.310Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/4352652a-2c0e-4263-807a-a62812823d5f/f52cbbb7-8b58-4120-abb6-d49c08bdd915/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/4352652a-2c0e-4263-807a-a62812823d5f/f52cbbb7-8b58-4120-abb6-d49c08bdd915/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
