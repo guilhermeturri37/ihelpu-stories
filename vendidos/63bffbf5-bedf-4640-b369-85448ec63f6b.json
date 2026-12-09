@@ -1,0 +1,27 @@
+{
+  "device_id": "63bffbf5-bedf-4640-b369-85448ec63f6b",
+  "modelo": "iPhone 14",
+  "loja": "sao-leopoldo",
+  "vendido_em": "2026-12-09T13:42:47.694Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "63bffbf5-bedf-4640-b369-85448ec63f6b",
+    "model": "iPhone 14",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "sao-leopoldo",
+    "sold_at": "2026-12-09T13:42:47.694Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a57d5dfd-2f07-4dac-93be-876f00e5c637/63bffbf5-bedf-4640-b369-85448ec63f6b/extra_1795873140428_1.jpeg",
+        "photo_type": "extra_1795873140428_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a57d5dfd-2f07-4dac-93be-876f00e5c637/63bffbf5-bedf-4640-b369-85448ec63f6b/extra_1795873140428_2.jpeg",
+        "photo_type": "extra_1795873140428_2"
+      }
+    ],
+    "teste": false
+  }
+}
