@@ -1,0 +1,43 @@
+{
+  "device_id": "1689cbaf-868e-4be5-8ba7-820151eca962",
+  "modelo": "iPhone 14",
+  "loja": "santa-maria",
+  "vendido_em": "2026-12-09T16:38:24.263Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "1689cbaf-868e-4be5-8ba7-820151eca962",
+    "model": "iPhone 14",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "santa-maria",
+    "sold_at": "2026-12-09T16:38:24.263Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/1689cbaf-868e-4be5-8ba7-820151eca962/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/1689cbaf-868e-4be5-8ba7-820151eca962/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/1689cbaf-868e-4be5-8ba7-820151eca962/extra_3.jpg",
+        "photo_type": "extra_3"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/1689cbaf-868e-4be5-8ba7-820151eca962/extra_1796824024755_1.jpg",
+        "photo_type": "extra_1796824024755_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/1689cbaf-868e-4be5-8ba7-820151eca962/extra_1796824024755_2.jpg",
+        "photo_type": "extra_1796824024755_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/1689cbaf-868e-4be5-8ba7-820151eca962/extra_1796824024755_3.jpg",
+        "photo_type": "extra_1796824024755_3"
+      }
+    ],
+    "teste": false
+  }
+}
