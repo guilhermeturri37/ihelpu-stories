@@ -1,0 +1,39 @@
+{
+  "device_id": "12388a88-1075-4425-8eed-7cadd7457f0e",
+  "modelo": "iPhone 14 Pro",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-09T16:00:50.211Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "12388a88-1075-4425-8eed-7cadd7457f0e",
+    "model": "iPhone 14 Pro",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-09T16:00:50.211Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/12388a88-1075-4425-8eed-7cadd7457f0e/extra_1795286052528_1.jpg",
+        "photo_type": "extra_1795286052528_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/12388a88-1075-4425-8eed-7cadd7457f0e/extra_1795286052528_2.jpg",
+        "photo_type": "extra_1795286052528_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/12388a88-1075-4425-8eed-7cadd7457f0e/extra_1795286052528_3.jpg",
+        "photo_type": "extra_1795286052528_3"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/12388a88-1075-4425-8eed-7cadd7457f0e/extra_1795286080236_1.jpg",
+        "photo_type": "extra_1795286080236_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/12388a88-1075-4425-8eed-7cadd7457f0e/extra_1795286080236_2.jpg",
+        "photo_type": "extra_1795286080236_2"
+      }
+    ],
+    "teste": false
+  }
+}
