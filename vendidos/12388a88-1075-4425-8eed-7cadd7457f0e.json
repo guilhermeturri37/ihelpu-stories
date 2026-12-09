@@ -3,7 +3,7 @@
   "modelo": "iPhone 14 Pro",
   "loja": "pelotas",
   "vendido_em": "2026-12-09T16:00:50.211Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "12388a88-1075-4425-8eed-7cadd7457f0e",
     "model": "iPhone 14 Pro",
@@ -36,5 +36,6 @@
     ],
     "teste": false
   },
-  "em": "2026-12-09T16:01:20+00:00"
+  "em": "2026-12-09T16:01:30+00:00",
+  "story_id": "18165627805500584"
 }
