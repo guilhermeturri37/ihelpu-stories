@@ -3,7 +3,7 @@
   "modelo": "iPhone 14",
   "loja": "santa-maria",
   "vendido_em": "2026-12-09T16:38:24.263Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "1689cbaf-868e-4be5-8ba7-820151eca962",
     "model": "iPhone 14",
@@ -40,6 +40,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-09T16:38:52+00:00",
-  "foto": "iphone-14-b.jpg"
+  "em": "2026-12-09T16:39:02+00:00",
+  "foto": "iphone-14-b.jpg",
+  "story_id": "17905573209609228"
 }
