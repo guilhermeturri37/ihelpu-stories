@@ -3,7 +3,7 @@
   "modelo": "iPhone 13",
   "loja": "trend",
   "vendido_em": "2026-12-09T19:22:57.119Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "66276ac5-ef5e-484c-bb5b-29b4bc3ecfd7",
     "model": "iPhone 13",
@@ -27,5 +27,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-09T19:23:32+00:00",
+  "foto": "iphone-13-e.jpg"
 }
