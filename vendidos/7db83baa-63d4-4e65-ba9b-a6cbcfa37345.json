@@ -3,7 +3,7 @@
   "modelo": "iPhone XR",
   "loja": "pelotas",
   "vendido_em": "2026-12-10T15:08:47.260Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "7db83baa-63d4-4e65-ba9b-a6cbcfa37345",
     "model": "iPhone XR",
@@ -27,5 +27,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-10T15:09:07+00:00"
 }
