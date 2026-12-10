@@ -1,0 +1,43 @@
+{
+  "device_id": "2cc12e55-1823-4a43-b14d-b0ee1b214fc8",
+  "modelo": "iPhone 11",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-10T14:42:37.348Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "2cc12e55-1823-4a43-b14d-b0ee1b214fc8",
+    "model": "iPhone 11",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-10T14:42:37.348Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/2cc12e55-1823-4a43-b14d-b0ee1b214fc8/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/2cc12e55-1823-4a43-b14d-b0ee1b214fc8/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/2cc12e55-1823-4a43-b14d-b0ee1b214fc8/extra_3.jpg",
+        "photo_type": "extra_3"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/2cc12e55-1823-4a43-b14d-b0ee1b214fc8/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/2cc12e55-1823-4a43-b14d-b0ee1b214fc8/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/2cc12e55-1823-4a43-b14d-b0ee1b214fc8/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
