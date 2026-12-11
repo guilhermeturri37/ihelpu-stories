@@ -1,0 +1,31 @@
+{
+  "device_id": "1d062f7e-fc11-4e17-b84f-daa3ce444d04",
+  "modelo": "iPhone 11",
+  "loja": "zona-sul",
+  "vendido_em": "2026-12-11T15:52:41.684Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "1d062f7e-fc11-4e17-b84f-daa3ce444d04",
+    "model": "iPhone 11",
+    "capacity": "128GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "zona-sul",
+    "sold_at": "2026-12-11T15:52:41.684Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/1d062f7e-fc11-4e17-b84f-daa3ce444d04/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/1d062f7e-fc11-4e17-b84f-daa3ce444d04/extra_2.jpeg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/1d062f7e-fc11-4e17-b84f-daa3ce444d04/extra_3.jpeg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
