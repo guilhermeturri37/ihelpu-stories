@@ -18532,6 +18532,44 @@
       "em": "2026-12-11T11:34:43+00:00",
       "horario": 8,
       "foto": "iphone-13-c.jpg"
+    },
+    {
+      "instancia": "NOVO HAMBURGO",
+      "device_id": "3272f2eb-a430-41d4-8e17-2e225b0710cd",
+      "modelo": "iPhone 13",
+      "em": "2026-12-11T11:35:09+00:00",
+      "horario": 8,
+      "foto": "iphone-13-d.jpg"
+    },
+    {
+      "instancia": "NOVO HAMBURGO",
+      "device_id": "3c1050b3-961b-46ad-8959-c75275e86d15",
+      "modelo": "iPhone XR",
+      "em": "2026-12-11T11:35:09+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "NOVO HAMBURGO",
+      "device_id": "4c57bf65-0260-437c-967a-06e0fa2e4a34",
+      "modelo": "iPhone 13 Pro Max",
+      "em": "2026-12-11T11:35:09+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "NOVO HAMBURGO",
+      "device_id": "78f49d46-a332-43e9-98f9-d5d8a7a3e42f",
+      "modelo": "iPhone 12",
+      "em": "2026-12-11T11:35:09+00:00",
+      "horario": 8,
+      "foto": "iphone-12-j.jpg"
+    },
+    {
+      "instancia": "NOVO HAMBURGO",
+      "device_id": "ba1dc185-623a-4c90-898c-911a0017d772",
+      "modelo": "iPhone 11",
+      "em": "2026-12-11T11:35:09+00:00",
+      "horario": 8,
+      "foto": "iphone-11-e.jpg"
     }
   ]
 }
