@@ -1,0 +1,18 @@
+{
+  "device_id": "21e38bec-0adc-4780-92cc-c0c4e89ec90c",
+  "modelo": "iPhone 15 Pro",
+  "loja": "zona-sul",
+  "vendido_em": "2026-12-11T13:06:25.961Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "21e38bec-0adc-4780-92cc-c0c4e89ec90c",
+    "model": "iPhone 15 Pro",
+    "capacity": "256GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "zona-sul",
+    "sold_at": "2026-12-11T13:06:25.961Z",
+    "photos": [],
+    "teste": false
+  }
+}
