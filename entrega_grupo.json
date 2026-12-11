@@ -18648,6 +18648,44 @@
       "em": "2026-12-11T11:35:59+00:00",
       "horario": 8,
       "foto": "iphone-15-a.jpg"
+    },
+    {
+      "instancia": "PELOTAS2",
+      "device_id": "9d4ca886-e931-435c-b274-bad6469fe7d0",
+      "modelo": "iPhone 13",
+      "em": "2026-12-11T11:36:24+00:00",
+      "horario": 8,
+      "foto": "iphone-13-a.jpg"
+    },
+    {
+      "instancia": "PELOTAS2",
+      "device_id": "640b6b8c-7e8d-4439-bbb1-00fd863bdecb",
+      "modelo": "iPhone 8",
+      "em": "2026-12-11T11:36:24+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "PELOTAS2",
+      "device_id": "c033f37f-1fd4-48d8-89a8-727f4aab4927",
+      "modelo": "iPhone 8 Plus",
+      "em": "2026-12-11T11:36:24+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "PELOTAS2",
+      "device_id": "e5259a5c-5a1f-445a-9b20-c8ed58321afd",
+      "modelo": "iPhone 15",
+      "em": "2026-12-11T11:36:24+00:00",
+      "horario": 8,
+      "foto": "iphone-15-b.jpg"
+    },
+    {
+      "instancia": "PELOTAS2",
+      "device_id": "6ae3a352-bbb7-40cf-acc0-cd67a1f4e27f",
+      "modelo": "iPhone 15 Pro",
+      "em": "2026-12-11T11:36:24+00:00",
+      "horario": 8,
+      "foto": "iphone-15-pro-b.jpg"
     }
   ]
 }
