@@ -18337,6 +18337,46 @@
       "modelo": "iPhone 12 Pro Max",
       "em": "2026-12-11T11:32:39+00:00",
       "horario": 8
+    },
+    {
+      "instancia": "iHelpU Corp Emerson",
+      "device_id": "6ae3a352-bbb7-40cf-acc0-cd67a1f4e27f",
+      "modelo": "iPhone 15 Pro",
+      "em": "2026-12-11T11:33:05+00:00",
+      "horario": 8,
+      "foto": "iphone-15-pro-b.jpg"
+    },
+    {
+      "instancia": "iHelpU Corp Emerson",
+      "device_id": "5e6ea390-b1a8-4e74-8872-07d7ac8c1631",
+      "modelo": "iPhone 15",
+      "em": "2026-12-11T11:33:05+00:00",
+      "horario": 8,
+      "foto": "iphone-15-a.jpg"
+    },
+    {
+      "instancia": "iHelpU Corp Emerson",
+      "device_id": "1d397b0d-385a-4031-bf09-c7644619c679",
+      "modelo": "iPhone 14",
+      "em": "2026-12-11T11:33:05+00:00",
+      "horario": 8,
+      "foto": "iphone-14-a.jpg"
+    },
+    {
+      "instancia": "iHelpU Corp Emerson",
+      "device_id": "428fb3ee-8639-411c-ae4a-9e05c1bf48b6",
+      "modelo": "iPhone 15 Pro Max",
+      "em": "2026-12-11T11:33:05+00:00",
+      "horario": 8,
+      "foto": "iphone-15-pro-a.jpg"
+    },
+    {
+      "instancia": "iHelpU Corp Emerson",
+      "device_id": "c9e10d0a-93fa-478b-8a3c-833456ec5898",
+      "modelo": "iPhone 13",
+      "em": "2026-12-11T11:33:05+00:00",
+      "horario": 8,
+      "foto": "iphone-13-f.jpg"
     }
   ]
 }
