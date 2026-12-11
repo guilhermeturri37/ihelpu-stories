@@ -2398,6 +2398,15 @@
       "em": "2026-12-11T11:00:43+00:00",
       "horario": 8,
       "foto": "iphone-15-pro-b.jpg"
+    },
+    {
+      "device_id": "51015989-2cd4-4710-8296-6512df943d18",
+      "modelo": "iPhone 14",
+      "story_id": null,
+      "em": "2026-12-11T13:05:27+00:00",
+      "horario": 10,
+      "estado": "publicando",
+      "foto": "iphone-14-a.jpg"
     }
   ]
 }
