@@ -3,7 +3,7 @@
   "modelo": "iPhone 13 Pro Max",
   "loja": "novo-hamburgo",
   "vendido_em": "2026-12-11T20:23:41.248Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "4c57bf65-0260-437c-967a-06e0fa2e4a34",
     "model": "iPhone 13 Pro Max",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-11T20:23:57+00:00"
 }
