@@ -3,7 +3,7 @@
   "modelo": "iPhone 11",
   "loja": "zona-sul",
   "vendido_em": "2026-12-11T15:52:41.684Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "1d062f7e-fc11-4e17-b84f-daa3ce444d04",
     "model": "iPhone 11",
@@ -27,5 +27,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-11T15:53:10+00:00",
+  "foto": "iphone-11-e.jpg"
 }
