@@ -18882,6 +18882,45 @@
       "em": "2026-12-12T11:33:55+00:00",
       "horario": 8,
       "foto": "iphone-15-a.jpg"
+    },
+    {
+      "instancia": "ZONA NORTE 2",
+      "device_id": "8927df75-86b5-42cb-825e-0c700fa94d7f",
+      "modelo": "iPhone 11",
+      "em": "2026-12-12T11:34:19+00:00",
+      "horario": 8,
+      "foto": "iphone-11-b.jpg"
+    },
+    {
+      "instancia": "ZONA NORTE 2",
+      "device_id": "92df5e89-1f51-4782-9bfb-a3028d7e5251",
+      "modelo": "iPhone 12",
+      "em": "2026-12-12T11:34:19+00:00",
+      "horario": 8,
+      "foto": "iphone-12-b.jpg"
+    },
+    {
+      "instancia": "ZONA NORTE 2",
+      "device_id": "0cf2107b-1ea2-43dc-b9e3-465c47f72842",
+      "modelo": "iPhone 14 Pro Max",
+      "em": "2026-12-12T11:34:19+00:00",
+      "horario": 8,
+      "foto": "iphone-14-pro-max-a.jpg"
+    },
+    {
+      "instancia": "ZONA NORTE 2",
+      "device_id": "36c81bab-b9fc-42eb-8820-d4d478046f6f",
+      "modelo": "iPhone 13",
+      "em": "2026-12-12T11:34:19+00:00",
+      "horario": 8,
+      "foto": "iphone-13-a.jpg"
+    },
+    {
+      "instancia": "ZONA NORTE 2",
+      "device_id": "7026d452-f58f-4364-b330-5037635c1159",
+      "modelo": "iPhone 11 Pro Max",
+      "em": "2026-12-12T11:34:19+00:00",
+      "horario": 8
     }
   ]
 }
