@@ -1,0 +1,27 @@
+{
+  "device_id": "c033f37f-1fd4-48d8-89a8-727f4aab4927",
+  "modelo": "iPhone 8 Plus",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-12T16:34:37.858Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "c033f37f-1fd4-48d8-89a8-727f4aab4927",
+    "model": "iPhone 8 Plus",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-12T16:34:37.858Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/c033f37f-1fd4-48d8-89a8-727f4aab4927/extra_1795799411275_1.jpg",
+        "photo_type": "extra_1795799411275_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/c033f37f-1fd4-48d8-89a8-727f4aab4927/extra_1795799411275_2.jpg",
+        "photo_type": "extra_1795799411275_2"
+      }
+    ],
+    "teste": false
+  }
+}
