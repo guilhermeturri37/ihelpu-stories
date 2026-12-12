@@ -2422,6 +2422,14 @@
       "em": "2026-12-12T11:00:47+00:00",
       "horario": 8,
       "foto": "iphone-13-e.jpg"
+    },
+    {
+      "device_id": "69b30ecc-ac0e-460a-8780-6c059b4dc0bc",
+      "modelo": "iPhone 14 Pro",
+      "story_id": null,
+      "em": "2026-12-12T13:00:21+00:00",
+      "horario": 10,
+      "estado": "publicando"
     }
   ]
 }
