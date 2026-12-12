@@ -3,7 +3,7 @@
   "modelo": "iPhone 13",
   "loja": "caxias-do-sul",
   "vendido_em": "2026-12-12T19:02:49.687Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "85da0cac-b350-4a64-882a-a417436b1009",
     "model": "iPhone 13",
@@ -35,5 +35,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-12T19:03:14+00:00",
+  "foto": "iphone-13-c.jpg"
 }
