@@ -3,7 +3,7 @@
   "modelo": "iPhone 13",
   "loja": "santa-maria",
   "vendido_em": "2026-12-12T15:06:03.598Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "b68d4b32-c367-4c7e-a64a-bdec589823c8",
     "model": "iPhone 13",
@@ -39,5 +39,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-12T15:06:20+00:00",
+  "foto": "iphone-13-f.jpg"
 }
