@@ -18765,6 +18765,45 @@
       "em": "2026-12-12T11:32:42+00:00",
       "horario": 8,
       "foto": "iphone-14-plus-c.jpg"
+    },
+    {
+      "instancia": "TREND2",
+      "device_id": "51015989-2cd4-4710-8296-6512df943d18",
+      "modelo": "iPhone 14",
+      "em": "2026-12-12T11:33:06+00:00",
+      "horario": 8,
+      "foto": "iphone-14-b.jpg"
+    },
+    {
+      "instancia": "TREND2",
+      "device_id": "9136790f-7ecc-4e8f-ba15-3ea27361381e",
+      "modelo": "iPhone 14 Plus",
+      "em": "2026-12-12T11:33:06+00:00",
+      "horario": 8,
+      "foto": "iphone-14-plus-a.jpg"
+    },
+    {
+      "instancia": "TREND2",
+      "device_id": "1959bdab-5242-4f4d-a6bc-9d59524d965e",
+      "modelo": "iPhone 13",
+      "em": "2026-12-12T11:33:06+00:00",
+      "horario": 8,
+      "foto": "iphone-13-d.jpg"
+    },
+    {
+      "instancia": "TREND2",
+      "device_id": "548215b5-3df1-477b-8514-5bb6dfecac3b",
+      "modelo": "iPhone 14 Pro",
+      "em": "2026-12-12T11:33:06+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "TREND2",
+      "device_id": "0654eec8-0410-46e1-8e23-d84ac10f5932",
+      "modelo": "iPhone 11",
+      "em": "2026-12-12T11:33:06+00:00",
+      "horario": 8,
+      "foto": "iphone-11-a.jpg"
     }
   ]
 }
