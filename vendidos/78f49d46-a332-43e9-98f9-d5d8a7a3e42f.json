@@ -3,7 +3,7 @@
   "modelo": "iPhone 12",
   "loja": "novo-hamburgo",
   "vendido_em": "2026-12-12T15:24:37.382Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "78f49d46-a332-43e9-98f9-d5d8a7a3e42f",
     "model": "iPhone 12",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-12T15:25:13+00:00",
-  "foto": "iphone-12-i.jpg"
+  "em": "2026-12-12T15:25:25+00:00",
+  "foto": "iphone-12-i.jpg",
+  "story_id": "18136536952809661"
 }
