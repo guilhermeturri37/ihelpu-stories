@@ -18804,6 +18804,46 @@
       "em": "2026-12-12T11:33:06+00:00",
       "horario": 8,
       "foto": "iphone-11-a.jpg"
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "984cdbd0-c6fb-48f0-b474-320b6542b8c0",
+      "modelo": "iPhone 15",
+      "em": "2026-12-12T11:33:29+00:00",
+      "horario": 8,
+      "foto": "iphone-15-b.jpg"
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "a0eed9e9-837b-4060-9a6d-461be7d72e49",
+      "modelo": "iPhone 14",
+      "em": "2026-12-12T11:33:29+00:00",
+      "horario": 8,
+      "foto": "iphone-14-a.jpg"
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "d446be05-dcf0-44be-bf02-010637a76c98",
+      "modelo": "iPhone 13",
+      "em": "2026-12-12T11:33:29+00:00",
+      "horario": 8,
+      "foto": "iphone-13-e.jpg"
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "46bacd2d-b395-4c2a-9d80-bfaaf3365e2a",
+      "modelo": "iPhone 13 mini",
+      "em": "2026-12-12T11:33:29+00:00",
+      "horario": 8,
+      "foto": "iphone-13-mini-a.jpg"
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "b2b65be3-5fbd-4e47-997d-5dfd46f98003",
+      "modelo": "iPhone 12 Pro",
+      "em": "2026-12-12T11:33:29+00:00",
+      "horario": 8,
+      "foto": "iphone-12-pro-a.jpg"
     }
   ]
 }
