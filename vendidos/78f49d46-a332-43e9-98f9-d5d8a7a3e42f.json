@@ -1,0 +1,27 @@
+{
+  "device_id": "78f49d46-a332-43e9-98f9-d5d8a7a3e42f",
+  "modelo": "iPhone 12",
+  "loja": "novo-hamburgo",
+  "vendido_em": "2026-12-12T15:24:37.382Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "78f49d46-a332-43e9-98f9-d5d8a7a3e42f",
+    "model": "iPhone 12",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "novo-hamburgo",
+    "sold_at": "2026-12-12T15:24:37.382Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/6696e62d-6503-487e-8735-58aa252d72b0/78f49d46-a332-43e9-98f9-d5d8a7a3e42f/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/6696e62d-6503-487e-8735-58aa252d72b0/78f49d46-a332-43e9-98f9-d5d8a7a3e42f/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
