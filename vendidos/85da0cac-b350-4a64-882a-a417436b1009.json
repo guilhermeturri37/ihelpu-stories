@@ -1,0 +1,39 @@
+{
+  "device_id": "85da0cac-b350-4a64-882a-a417436b1009",
+  "modelo": "iPhone 13",
+  "loja": "caxias-do-sul",
+  "vendido_em": "2026-12-12T19:02:49.687Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "85da0cac-b350-4a64-882a-a417436b1009",
+    "model": "iPhone 13",
+    "capacity": "128GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "caxias-do-sul",
+    "sold_at": "2026-12-12T19:02:49.687Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/0e8d732a-56e6-4692-8837-9528cf5d3597/85da0cac-b350-4a64-882a-a417436b1009/front.jpg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/0e8d732a-56e6-4692-8837-9528cf5d3597/85da0cac-b350-4a64-882a-a417436b1009/back.jpg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/85da0cac-b350-4a64-882a-a417436b1009/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/85da0cac-b350-4a64-882a-a417436b1009/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/85da0cac-b350-4a64-882a-a417436b1009/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
