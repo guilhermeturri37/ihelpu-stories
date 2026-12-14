@@ -3,7 +3,7 @@
   "modelo": "iPhone 13 mini",
   "loja": "zona-sul",
   "vendido_em": "2026-12-14T13:33:31.902Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "46bacd2d-b395-4c2a-9d80-bfaaf3365e2a",
     "model": "iPhone 13 mini",
@@ -28,6 +28,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-14T13:33:56+00:00",
-  "foto": "iphone-13-mini-a.jpg"
+  "em": "2026-12-14T13:34:05+00:00",
+  "foto": "iphone-13-mini-a.jpg",
+  "story_id": "18122176712047869"
 }
