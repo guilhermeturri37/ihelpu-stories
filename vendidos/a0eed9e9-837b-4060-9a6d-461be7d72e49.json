@@ -3,7 +3,7 @@
   "modelo": "iPhone 14",
   "loja": "zona-sul",
   "vendido_em": "2026-12-14T14:00:01.132Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "a0eed9e9-837b-4060-9a6d-461be7d72e49",
     "model": "iPhone 14",
@@ -28,6 +28,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-14T14:00:35+00:00",
-  "foto": "iphone-14-a.jpg"
+  "em": "2026-12-14T14:00:45+00:00",
+  "foto": "iphone-14-a.jpg",
+  "story_id": "18150402400573572"
 }
