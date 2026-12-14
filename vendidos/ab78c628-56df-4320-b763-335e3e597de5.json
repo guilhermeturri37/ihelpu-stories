@@ -3,7 +3,7 @@
   "modelo": "iPhone 12",
   "loja": "zona-norte",
   "vendido_em": "2026-12-14T17:13:57.020Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "ab78c628-56df-4320-b763-335e3e597de5",
     "model": "iPhone 12",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-14T17:14:47+00:00",
-  "foto": "iphone-12-j.jpg"
+  "em": "2026-12-14T17:14:59+00:00",
+  "foto": "iphone-12-j.jpg",
+  "story_id": "18134540065855940"
 }
