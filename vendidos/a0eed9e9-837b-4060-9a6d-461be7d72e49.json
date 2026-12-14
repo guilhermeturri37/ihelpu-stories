@@ -1,0 +1,31 @@
+{
+  "device_id": "a0eed9e9-837b-4060-9a6d-461be7d72e49",
+  "modelo": "iPhone 14",
+  "loja": "zona-sul",
+  "vendido_em": "2026-12-14T14:00:01.132Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "a0eed9e9-837b-4060-9a6d-461be7d72e49",
+    "model": "iPhone 14",
+    "capacity": "256GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "zona-sul",
+    "sold_at": "2026-12-14T14:00:01.132Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/a0eed9e9-837b-4060-9a6d-461be7d72e49/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/a0eed9e9-837b-4060-9a6d-461be7d72e49/extra_2.jpeg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/a0eed9e9-837b-4060-9a6d-461be7d72e49/extra_3.jpeg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
