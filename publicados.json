@@ -2448,10 +2448,9 @@
     {
       "device_id": "84e06cf1-7ad3-4cd9-b56c-a719d2002488",
       "modelo": "iPhone 14",
-      "story_id": null,
-      "em": "2026-12-14T13:00:31+00:00",
+      "story_id": "18029432615868378",
+      "em": "2026-12-14T13:00:47+00:00",
       "horario": 10,
-      "estado": "publicando",
       "foto": "iphone-14-b.jpg"
     }
   ]
