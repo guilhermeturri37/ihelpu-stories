@@ -19191,6 +19191,43 @@
       "em": "2026-12-14T11:32:55+00:00",
       "horario": 8,
       "foto": "iphone-15-pro-b.jpg"
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "3a019436-b422-43cc-ab02-8de3cf7cf77f",
+      "modelo": "iPhone 13",
+      "em": "2026-12-14T11:33:21+00:00",
+      "horario": 8,
+      "foto": "iphone-13-c.jpg"
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "96147149-5187-4d06-b09b-3f6f19841417",
+      "modelo": "iPhone 8 Plus",
+      "em": "2026-12-14T11:33:21+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "cb76e938-5dd3-48b1-a378-6a242682ab80",
+      "modelo": "iPhone 14",
+      "em": "2026-12-14T11:33:21+00:00",
+      "horario": 8,
+      "foto": "iphone-14-b.jpg"
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "698dff7d-8d23-4bf1-ad77-0f326f1a2a68",
+      "modelo": "iPhone SE (2ª geração)",
+      "em": "2026-12-14T11:33:21+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "ZONASUL",
+      "device_id": "fb306e55-1270-48a3-b281-efc3c24c9065",
+      "modelo": "iPhone 14 Pro",
+      "em": "2026-12-14T11:33:21+00:00",
+      "horario": 8
     }
   ]
 }
