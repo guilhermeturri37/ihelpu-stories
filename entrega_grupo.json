@@ -19151,6 +19151,46 @@
       "em": "2026-12-14T11:32:29+00:00",
       "horario": 8,
       "foto": "iphone-13-a.jpg"
+    },
+    {
+      "instancia": "TREND2",
+      "device_id": "e86580cb-c6bd-4032-968a-3219f4074451",
+      "modelo": "iPhone 14",
+      "em": "2026-12-14T11:32:55+00:00",
+      "horario": 8,
+      "foto": "iphone-14-a.jpg"
+    },
+    {
+      "instancia": "TREND2",
+      "device_id": "4ef91092-188d-425a-849f-7a4a0f6e16f5",
+      "modelo": "iPhone 11",
+      "em": "2026-12-14T11:32:55+00:00",
+      "horario": 8,
+      "foto": "iphone-11-f.jpg"
+    },
+    {
+      "instancia": "TREND2",
+      "device_id": "57614de2-1721-450c-a82e-81b8932a286d",
+      "modelo": "iPhone 13",
+      "em": "2026-12-14T11:32:55+00:00",
+      "horario": 8,
+      "foto": "iphone-13-b.jpg"
+    },
+    {
+      "instancia": "TREND2",
+      "device_id": "ea6b48bd-7b7a-4669-a217-a2cf1bec9d6b",
+      "modelo": "iPhone 15 Pro Max",
+      "em": "2026-12-14T11:32:55+00:00",
+      "horario": 8,
+      "foto": "iphone-15-pro-a.jpg"
+    },
+    {
+      "instancia": "TREND2",
+      "device_id": "d286b604-a653-47af-a7ce-5100ab12f50e",
+      "modelo": "iPhone 15 Pro",
+      "em": "2026-12-14T11:32:55+00:00",
+      "horario": 8,
+      "foto": "iphone-15-pro-b.jpg"
     }
   ]
 }
