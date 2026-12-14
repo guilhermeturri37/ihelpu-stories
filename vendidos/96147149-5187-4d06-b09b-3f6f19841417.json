@@ -1,0 +1,31 @@
+{
+  "device_id": "96147149-5187-4d06-b09b-3f6f19841417",
+  "modelo": "iPhone 8 Plus",
+  "loja": "zona-sul",
+  "vendido_em": "2026-12-14T18:30:47.244Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "96147149-5187-4d06-b09b-3f6f19841417",
+    "model": "iPhone 8 Plus",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-sul",
+    "sold_at": "2026-12-14T18:30:47.244Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/96147149-5187-4d06-b09b-3f6f19841417/extra_1796825685074_1.jpeg",
+        "photo_type": "extra_1796825685074_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/96147149-5187-4d06-b09b-3f6f19841417/extra_1796825685074_2.jpeg",
+        "photo_type": "extra_1796825685074_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/96147149-5187-4d06-b09b-3f6f19841417/extra_1796825685074_3.jpeg",
+        "photo_type": "extra_1796825685074_3"
+      }
+    ],
+    "teste": false
+  }
+}
