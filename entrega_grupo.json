@@ -19228,6 +19228,43 @@
       "modelo": "iPhone 14 Pro",
       "em": "2026-12-14T11:33:21+00:00",
       "horario": 8
+    },
+    {
+      "instancia": "SANTAMARIA",
+      "device_id": "8628ece6-0441-4b46-9912-939e752fee30",
+      "modelo": "iPhone 16",
+      "em": "2026-12-14T11:33:47+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "SANTAMARIA",
+      "device_id": "6645107a-bedb-41cb-9dbb-4af415da1827",
+      "modelo": "iPhone 14 Pro",
+      "em": "2026-12-14T11:33:47+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "SANTAMARIA",
+      "device_id": "97f45990-ee59-4b50-88b1-67a637f9adf6",
+      "modelo": "iPhone SE (2ª geração)",
+      "em": "2026-12-14T11:33:47+00:00",
+      "horario": 8
+    },
+    {
+      "instancia": "SANTAMARIA",
+      "device_id": "0b3795af-a29d-4601-8c2c-a8b6692533b9",
+      "modelo": "iPhone 13",
+      "em": "2026-12-14T11:33:47+00:00",
+      "horario": 8,
+      "foto": "iphone-13-d.jpg"
+    },
+    {
+      "instancia": "SANTAMARIA",
+      "device_id": "84e06cf1-7ad3-4cd9-b56c-a719d2002488",
+      "modelo": "iPhone 14",
+      "em": "2026-12-14T11:33:47+00:00",
+      "horario": 8,
+      "foto": "iphone-14-a.jpg"
     }
   ]
 }
