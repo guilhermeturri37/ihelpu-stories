@@ -1,0 +1,31 @@
+{
+  "device_id": "46bacd2d-b395-4c2a-9d80-bfaaf3365e2a",
+  "modelo": "iPhone 13 mini",
+  "loja": "zona-sul",
+  "vendido_em": "2026-12-14T13:33:31.902Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "46bacd2d-b395-4c2a-9d80-bfaaf3365e2a",
+    "model": "iPhone 13 mini",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-sul",
+    "sold_at": "2026-12-14T13:33:31.902Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/46bacd2d-b395-4c2a-9d80-bfaaf3365e2a/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/46bacd2d-b395-4c2a-9d80-bfaaf3365e2a/extra_2.jpeg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/46bacd2d-b395-4c2a-9d80-bfaaf3365e2a/extra_3.jpeg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
