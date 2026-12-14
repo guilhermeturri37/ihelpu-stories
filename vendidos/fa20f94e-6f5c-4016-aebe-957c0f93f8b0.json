@@ -1,0 +1,31 @@
+{
+  "device_id": "fa20f94e-6f5c-4016-aebe-957c0f93f8b0",
+  "modelo": "iPhone 13",
+  "loja": "trend",
+  "vendido_em": "2026-12-14T12:53:44.341Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "fa20f94e-6f5c-4016-aebe-957c0f93f8b0",
+    "model": "iPhone 13",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "trend",
+    "sold_at": "2026-12-14T12:53:44.341Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/fa20f94e-6f5c-4016-aebe-957c0f93f8b0/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/fa20f94e-6f5c-4016-aebe-957c0f93f8b0/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/fa20f94e-6f5c-4016-aebe-957c0f93f8b0/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
