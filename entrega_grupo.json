@@ -19379,6 +19379,45 @@
       "em": "2026-12-14T11:35:02+00:00",
       "horario": 8,
       "foto": "iphone-14-b.jpg"
+    },
+    {
+      "instancia": "CANOAS",
+      "device_id": "0e17881d-9eb0-4d95-8cef-3147d51e7104",
+      "modelo": "iPhone 15",
+      "em": "2026-12-14T11:35:28+00:00",
+      "horario": 8,
+      "foto": "iphone-15-b.jpg"
+    },
+    {
+      "instancia": "CANOAS",
+      "device_id": "5aa3a24a-da31-4d47-86a5-96cf8ee60b93",
+      "modelo": "iPhone 13",
+      "em": "2026-12-14T11:35:28+00:00",
+      "horario": 8,
+      "foto": "iphone-13-b.jpg"
+    },
+    {
+      "instancia": "CANOAS",
+      "device_id": "560f77b6-6eff-4e19-af55-9630a997c6ae",
+      "modelo": "iPhone 14 Pro Max",
+      "em": "2026-12-14T11:35:28+00:00",
+      "horario": 8,
+      "foto": "iphone-14-pro-max-a.jpg"
+    },
+    {
+      "instancia": "CANOAS",
+      "device_id": "081d3db7-2177-432d-bbd2-716fe35881e2",
+      "modelo": "iPhone 14",
+      "em": "2026-12-14T11:35:28+00:00",
+      "horario": 8,
+      "foto": "iphone-14-a.jpg"
+    },
+    {
+      "instancia": "CANOAS",
+      "device_id": "85f1a8e4-c76a-4d0c-859a-03a3beb0b8b9",
+      "modelo": "iPhone 14 Pro",
+      "em": "2026-12-14T11:35:28+00:00",
+      "horario": 8
     }
   ]
 }
