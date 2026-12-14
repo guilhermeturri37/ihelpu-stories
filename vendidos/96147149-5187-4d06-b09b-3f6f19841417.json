@@ -3,7 +3,7 @@
   "modelo": "iPhone 8 Plus",
   "loja": "zona-sul",
   "vendido_em": "2026-12-14T18:30:47.244Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "96147149-5187-4d06-b09b-3f6f19841417",
     "model": "iPhone 8 Plus",
@@ -28,5 +28,6 @@
     ],
     "teste": false
   },
-  "em": "2026-12-14T18:31:34+00:00"
+  "em": "2026-12-14T18:31:45+00:00",
+  "story_id": "18138482375511550"
 }
