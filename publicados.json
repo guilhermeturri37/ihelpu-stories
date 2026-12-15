@@ -2467,6 +2467,14 @@
       "story_id": "18119973083609612",
       "em": "2026-12-15T11:05:34+00:00",
       "horario": 8
+    },
+    {
+      "device_id": "9caf4504-cbdb-45af-a786-470a09d068e7",
+      "modelo": "Apple Watch Series 7",
+      "story_id": null,
+      "em": "2026-12-15T13:00:45+00:00",
+      "horario": 10,
+      "estado": "publicando"
     }
   ]
 }
