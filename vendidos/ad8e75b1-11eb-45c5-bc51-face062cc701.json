@@ -3,7 +3,7 @@
   "modelo": "iPhone 13 Pro Max",
   "loja": "sao-leopoldo",
   "vendido_em": "2026-12-15T16:36:09.916Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "ad8e75b1-11eb-45c5-bc51-face062cc701",
     "model": "iPhone 13 Pro Max",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-15T16:36:46+00:00"
 }
