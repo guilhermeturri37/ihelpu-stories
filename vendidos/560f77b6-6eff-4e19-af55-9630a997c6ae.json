@@ -3,7 +3,7 @@
   "modelo": "iPhone 14 Pro Max",
   "loja": "canoas",
   "vendido_em": "2026-12-15T12:26:12.124Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "560f77b6-6eff-4e19-af55-9630a997c6ae",
     "model": "iPhone 14 Pro Max",
@@ -28,6 +28,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-15T12:26:29+00:00",
-  "foto": "iphone-14-pro-max-a.jpg"
+  "em": "2026-12-15T12:26:42+00:00",
+  "foto": "iphone-14-pro-max-a.jpg",
+  "story_id": "18135705007695517"
 }
