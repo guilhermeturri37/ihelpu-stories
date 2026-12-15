@@ -3,7 +3,7 @@
   "modelo": "iPhone 15 Pro",
   "loja": "zona-norte",
   "vendido_em": "2026-12-15T15:25:46.097Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "6ae3a352-bbb7-40cf-acc0-cd67a1f4e27f",
     "model": "iPhone 15 Pro",
@@ -28,6 +28,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-15T15:26:09+00:00",
-  "foto": "iphone-15-pro-b.jpg"
+  "em": "2026-12-15T15:26:22+00:00",
+  "foto": "iphone-15-pro-b.jpg",
+  "story_id": "18445436581194155"
 }
