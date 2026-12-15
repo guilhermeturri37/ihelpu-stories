@@ -2460,6 +2460,14 @@
       "em": "2026-12-14T15:00:43+00:00",
       "horario": 12,
       "foto": "iphone-11-f.jpg"
+    },
+    {
+      "device_id": "74b89d7b-592b-4799-a710-3321606847e5",
+      "modelo": "iPhone 17 Air",
+      "story_id": null,
+      "em": "2026-12-15T11:05:26+00:00",
+      "horario": 8,
+      "estado": "publicando"
     }
   ]
 }
