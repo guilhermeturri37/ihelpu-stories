@@ -3,7 +3,7 @@
   "modelo": "iPhone 15 Pro",
   "loja": "canoas",
   "vendido_em": "2026-12-15T20:44:59.490Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "777e52d5-4615-4ae2-86f7-ec84e77defe6",
     "model": "iPhone 15 Pro",
@@ -27,5 +27,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-15T20:45:26+00:00",
+  "foto": "iphone-15-pro-a.jpg"
 }
