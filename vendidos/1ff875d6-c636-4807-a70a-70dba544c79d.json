@@ -1,0 +1,43 @@
+{
+  "device_id": "1ff875d6-c636-4807-a70a-70dba544c79d",
+  "modelo": "iPhone 14",
+  "loja": "zona-norte",
+  "vendido_em": "2026-12-16T20:58:03.390Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "1ff875d6-c636-4807-a70a-70dba544c79d",
+    "model": "iPhone 14",
+    "capacity": "128GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-12-16T20:58:03.390Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/1ff875d6-c636-4807-a70a-70dba544c79d/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/1ff875d6-c636-4807-a70a-70dba544c79d/extra_2.jpeg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/1ff875d6-c636-4807-a70a-70dba544c79d/extra_3.jpeg",
+        "photo_type": "extra_3"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/1ff875d6-c636-4807-a70a-70dba544c79d/extra_1796159351490_1.jpeg",
+        "photo_type": "extra_1796159351490_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/1ff875d6-c636-4807-a70a-70dba544c79d/extra_1796159351490_2.jpeg",
+        "photo_type": "extra_1796159351490_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/1ff875d6-c636-4807-a70a-70dba544c79d/extra_1796159351490_3.jpeg",
+        "photo_type": "extra_1796159351490_3"
+      }
+    ],
+    "teste": false
+  }
+}
