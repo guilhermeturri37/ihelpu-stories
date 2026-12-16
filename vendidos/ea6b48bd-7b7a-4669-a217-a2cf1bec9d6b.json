@@ -3,7 +3,7 @@
   "modelo": "iPhone 15 Pro Max",
   "loja": "trend",
   "vendido_em": "2026-12-16T20:55:47.999Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "ea6b48bd-7b7a-4669-a217-a2cf1bec9d6b",
     "model": "iPhone 15 Pro Max",
@@ -28,6 +28,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-16T20:56:12+00:00",
-  "foto": "iphone-15-pro-b.jpg"
+  "em": "2026-12-16T20:56:23+00:00",
+  "foto": "iphone-15-pro-b.jpg",
+  "story_id": "18106951313054996"
 }
