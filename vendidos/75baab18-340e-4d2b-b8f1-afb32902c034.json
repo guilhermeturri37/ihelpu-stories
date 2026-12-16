@@ -3,7 +3,7 @@
   "modelo": "iPhone 14 Pro Max",
   "loja": "caxias-do-sul",
   "vendido_em": "2026-12-16T12:36:02.872Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "75baab18-340e-4d2b-b8f1-afb32902c034",
     "model": "iPhone 14 Pro Max",
@@ -36,6 +36,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-16T12:36:28+00:00",
-  "foto": "iphone-14-pro-max-a.jpg"
+  "em": "2026-12-16T12:36:41+00:00",
+  "foto": "iphone-14-pro-max-a.jpg",
+  "story_id": "18119064455034381"
 }
