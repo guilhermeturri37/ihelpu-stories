@@ -1,0 +1,39 @@
+{
+  "device_id": "75baab18-340e-4d2b-b8f1-afb32902c034",
+  "modelo": "iPhone 14 Pro Max",
+  "loja": "caxias-do-sul",
+  "vendido_em": "2026-12-16T12:36:02.872Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "75baab18-340e-4d2b-b8f1-afb32902c034",
+    "model": "iPhone 14 Pro Max",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "caxias-do-sul",
+    "sold_at": "2026-12-16T12:36:02.872Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/2c93df62-68ba-414c-90c8-7e7da9a32790/75baab18-340e-4d2b-b8f1-afb32902c034/front.jpg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/2c93df62-68ba-414c-90c8-7e7da9a32790/75baab18-340e-4d2b-b8f1-afb32902c034/back.jpg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/75baab18-340e-4d2b-b8f1-afb32902c034/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/75baab18-340e-4d2b-b8f1-afb32902c034/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/75baab18-340e-4d2b-b8f1-afb32902c034/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
