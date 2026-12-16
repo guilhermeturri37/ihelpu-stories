@@ -2488,6 +2488,15 @@
       "story_id": "17969616000240097",
       "em": "2026-12-16T11:05:36+00:00",
       "horario": 8
+    },
+    {
+      "device_id": "b6e26578-ed68-4e87-8c25-0e78117bac20",
+      "modelo": "iPhone 11",
+      "story_id": null,
+      "em": "2026-12-16T13:05:22+00:00",
+      "horario": 10,
+      "estado": "publicando",
+      "foto": "iphone-11-g.jpg"
     }
   ]
 }
