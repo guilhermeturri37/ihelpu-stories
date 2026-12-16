@@ -1,0 +1,43 @@
+{
+  "device_id": "6645107a-bedb-41cb-9dbb-4af415da1827",
+  "modelo": "iPhone 14 Pro",
+  "loja": "santa-maria",
+  "vendido_em": "2026-12-16T14:48:59.289Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "6645107a-bedb-41cb-9dbb-4af415da1827",
+    "model": "iPhone 14 Pro",
+    "capacity": "256GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "santa-maria",
+    "sold_at": "2026-12-16T14:48:59.289Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/6645107a-bedb-41cb-9dbb-4af415da1827/extra_1796394797422_1.jpg",
+        "photo_type": "extra_1796394797422_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/6645107a-bedb-41cb-9dbb-4af415da1827/extra_1796394797422_2.jpg",
+        "photo_type": "extra_1796394797422_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/6645107a-bedb-41cb-9dbb-4af415da1827/extra_1796394797422_3.jpg",
+        "photo_type": "extra_1796394797422_3"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/6645107a-bedb-41cb-9dbb-4af415da1827/extra_1796394940168_1.jpg",
+        "photo_type": "extra_1796394940168_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/6645107a-bedb-41cb-9dbb-4af415da1827/extra_1796394940168_2.jpg",
+        "photo_type": "extra_1796394940168_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/6645107a-bedb-41cb-9dbb-4af415da1827/extra_1796394940168_3.jpg",
+        "photo_type": "extra_1796394940168_3"
+      }
+    ],
+    "teste": false
+  }
+}
