@@ -3,7 +3,7 @@
   "modelo": "iPhone 14 Pro",
   "loja": "santa-maria",
   "vendido_em": "2026-12-16T14:48:59.289Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "6645107a-bedb-41cb-9dbb-4af415da1827",
     "model": "iPhone 14 Pro",
@@ -39,5 +39,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-16T14:49:25+00:00"
 }
