@@ -3,7 +3,7 @@
   "modelo": "iPhone 11",
   "loja": "sao-leopoldo",
   "vendido_em": "2026-12-16T18:15:37.802Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "b6e26578-ed68-4e87-8c25-0e78117bac20",
     "model": "iPhone 11",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-16T18:15:56+00:00",
-  "foto": "iphone-11-g.jpg"
+  "em": "2026-12-16T18:16:10+00:00",
+  "foto": "iphone-11-g.jpg",
+  "story_id": "18004674312028439"
 }
