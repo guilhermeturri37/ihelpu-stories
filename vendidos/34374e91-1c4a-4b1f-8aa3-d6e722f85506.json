@@ -1,0 +1,31 @@
+{
+  "device_id": "34374e91-1c4a-4b1f-8aa3-d6e722f85506",
+  "modelo": "iPhone 13 Pro Max",
+  "loja": "zona-norte",
+  "vendido_em": "2026-12-16T14:25:55.461Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "34374e91-1c4a-4b1f-8aa3-d6e722f85506",
+    "model": "iPhone 13 Pro Max",
+    "capacity": "128GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-12-16T14:25:55.461Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/34374e91-1c4a-4b1f-8aa3-d6e722f85506/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/34374e91-1c4a-4b1f-8aa3-d6e722f85506/extra_2.jpeg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/34374e91-1c4a-4b1f-8aa3-d6e722f85506/extra_3.jpeg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
