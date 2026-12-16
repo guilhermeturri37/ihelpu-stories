@@ -1,0 +1,31 @@
+{
+  "device_id": "ea6b48bd-7b7a-4669-a217-a2cf1bec9d6b",
+  "modelo": "iPhone 15 Pro Max",
+  "loja": "trend",
+  "vendido_em": "2026-12-16T20:55:47.999Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "ea6b48bd-7b7a-4669-a217-a2cf1bec9d6b",
+    "model": "iPhone 15 Pro Max",
+    "capacity": "256GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "trend",
+    "sold_at": "2026-12-16T20:55:47.999Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/ea6b48bd-7b7a-4669-a217-a2cf1bec9d6b/extra_3.jpg",
+        "photo_type": "extra_3"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/ea6b48bd-7b7a-4669-a217-a2cf1bec9d6b/extra_1795525817375_1.jpg",
+        "photo_type": "extra_1795525817375_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/ea6b48bd-7b7a-4669-a217-a2cf1bec9d6b/extra_1795525817375_2.jpg",
+        "photo_type": "extra_1795525817375_2"
+      }
+    ],
+    "teste": false
+  }
+}
