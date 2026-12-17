@@ -1,0 +1,27 @@
+{
+  "device_id": "698dff7d-8d23-4bf1-ad77-0f326f1a2a68",
+  "modelo": "iPhone SE (2ª geração)",
+  "loja": "zona-sul",
+  "vendido_em": "2026-12-17T13:21:35.854Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "698dff7d-8d23-4bf1-ad77-0f326f1a2a68",
+    "model": "iPhone SE (2ª geração)",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-sul",
+    "sold_at": "2026-12-17T13:21:35.854Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/f7147e02-6707-4c16-982a-ff47e40a447c/698dff7d-8d23-4bf1-ad77-0f326f1a2a68/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/f7147e02-6707-4c16-982a-ff47e40a447c/698dff7d-8d23-4bf1-ad77-0f326f1a2a68/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
