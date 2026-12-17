@@ -1,0 +1,27 @@
+{
+  "device_id": "0f615d79-ca28-45f7-b4b4-5ad22d06a9d9",
+  "modelo": "iPhone 8 Plus",
+  "loja": "caxias-do-sul",
+  "vendido_em": "2026-12-17T15:45:52.253Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "0f615d79-ca28-45f7-b4b4-5ad22d06a9d9",
+    "model": "iPhone 8 Plus",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "caxias-do-sul",
+    "sold_at": "2026-12-17T15:45:52.253Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/da3c47cf-b220-4d36-b4ea-c1b6482975aa/0f615d79-ca28-45f7-b4b4-5ad22d06a9d9/front.jpg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/da3c47cf-b220-4d36-b4ea-c1b6482975aa/0f615d79-ca28-45f7-b4b4-5ad22d06a9d9/back.jpg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
