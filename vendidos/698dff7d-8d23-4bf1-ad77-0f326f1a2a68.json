@@ -3,7 +3,7 @@
   "modelo": "iPhone SE (2ª geração)",
   "loja": "zona-sul",
   "vendido_em": "2026-12-17T13:21:35.854Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "698dff7d-8d23-4bf1-ad77-0f326f1a2a68",
     "model": "iPhone SE (2ª geração)",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-17T13:22:05+00:00"
 }
