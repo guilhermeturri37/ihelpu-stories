@@ -1,0 +1,43 @@
+{
+  "device_id": "8628ece6-0441-4b46-9912-939e752fee30",
+  "modelo": "iPhone 16",
+  "loja": "santa-maria",
+  "vendido_em": "2026-12-17T19:50:10.063Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "8628ece6-0441-4b46-9912-939e752fee30",
+    "model": "iPhone 16",
+    "capacity": "128GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "santa-maria",
+    "sold_at": "2026-12-17T19:50:10.063Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/8628ece6-0441-4b46-9912-939e752fee30/extra_1796394515169_1.jpg",
+        "photo_type": "extra_1796394515169_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/8628ece6-0441-4b46-9912-939e752fee30/extra_1796394515169_2.jpg",
+        "photo_type": "extra_1796394515169_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/8628ece6-0441-4b46-9912-939e752fee30/extra_1796394564961_1.jpg",
+        "photo_type": "extra_1796394564961_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/8628ece6-0441-4b46-9912-939e752fee30/extra_1796394564961_2.jpg",
+        "photo_type": "extra_1796394564961_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/8628ece6-0441-4b46-9912-939e752fee30/extra_1796394564961_3.jpg",
+        "photo_type": "extra_1796394564961_3"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a1bd024b-cae6-443d-9647-396018d9acdd/8628ece6-0441-4b46-9912-939e752fee30/extra_1796394590370_1.jpg",
+        "photo_type": "extra_1796394590370_1"
+      }
+    ],
+    "teste": false
+  }
+}
