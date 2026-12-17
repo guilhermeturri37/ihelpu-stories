@@ -3,7 +3,7 @@
   "modelo": "iPhone 8 Plus",
   "loja": "caxias-do-sul",
   "vendido_em": "2026-12-17T15:45:52.253Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "0f615d79-ca28-45f7-b4b4-5ad22d06a9d9",
     "model": "iPhone 8 Plus",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-17T15:46:37+00:00"
 }
