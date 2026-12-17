@@ -3,7 +3,7 @@
   "modelo": "iPhone 16",
   "loja": "santa-maria",
   "vendido_em": "2026-12-17T19:50:10.063Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "8628ece6-0441-4b46-9912-939e752fee30",
     "model": "iPhone 16",
@@ -39,5 +39,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-17T19:50:27+00:00"
 }
