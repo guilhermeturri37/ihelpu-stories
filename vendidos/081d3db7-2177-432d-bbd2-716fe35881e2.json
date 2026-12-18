@@ -3,7 +3,7 @@
   "modelo": "iPhone 14",
   "loja": "canoas",
   "vendido_em": "2026-12-18T15:57:33.854Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "081d3db7-2177-432d-bbd2-716fe35881e2",
     "model": "iPhone 14",
@@ -27,5 +27,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-18T15:58:07+00:00",
+  "foto": "iphone-14-b.jpg"
 }
