@@ -3,7 +3,7 @@
   "modelo": "iPhone 14 Plus",
   "loja": "trend",
   "vendido_em": "2026-12-18T16:44:22.398Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "9136790f-7ecc-4e8f-ba15-3ea27361381e",
     "model": "iPhone 14 Plus",
@@ -27,5 +27,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-18T16:44:52+00:00",
+  "foto": "iphone-14-plus-c.jpg"
 }
