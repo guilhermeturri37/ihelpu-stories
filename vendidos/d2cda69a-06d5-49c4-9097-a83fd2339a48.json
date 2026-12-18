@@ -3,7 +3,7 @@
   "modelo": "iPhone 16 Pro",
   "loja": "trend",
   "vendido_em": "2026-12-18T16:17:55.697Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "d2cda69a-06d5-49c4-9097-a83fd2339a48",
     "model": "iPhone 16 Pro",
@@ -35,5 +35,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-18T16:18:17+00:00"
 }
