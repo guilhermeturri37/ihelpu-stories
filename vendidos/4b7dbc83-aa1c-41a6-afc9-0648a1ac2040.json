@@ -3,7 +3,7 @@
   "modelo": "iPhone 14 Plus",
   "loja": "caxias-do-sul",
   "vendido_em": "2026-12-18T17:56:47.509Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "4b7dbc83-aa1c-41a6-afc9-0648a1ac2040",
     "model": "iPhone 14 Plus",
@@ -28,6 +28,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-18T17:57:25+00:00",
-  "foto": "iphone-14-plus-c.jpg"
+  "em": "2026-12-18T17:57:32+00:00",
+  "foto": "iphone-14-plus-c.jpg",
+  "story_id": "18121227485014313"
 }
