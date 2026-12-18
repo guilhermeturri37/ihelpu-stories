@@ -3,7 +3,7 @@
   "modelo": "iPhone 11",
   "loja": "santa-maria",
   "vendido_em": "2026-12-18T13:19:48.432Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "d72c280b-15fe-43d8-8dc1-ff3afbf4c9ef",
     "model": "iPhone 11",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-18T13:20:30+00:00",
-  "foto": "iphone-11-c.jpg"
+  "em": "2026-12-18T13:20:40+00:00",
+  "foto": "iphone-11-c.jpg",
+  "story_id": "17974988309962051"
 }
