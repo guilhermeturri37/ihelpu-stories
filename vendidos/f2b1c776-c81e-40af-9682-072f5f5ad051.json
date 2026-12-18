@@ -1,0 +1,27 @@
+{
+  "device_id": "f2b1c776-c81e-40af-9682-072f5f5ad051",
+  "modelo": "iPhone 14 Pro",
+  "loja": "sao-leopoldo",
+  "vendido_em": "2026-12-18T16:51:44.600Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "f2b1c776-c81e-40af-9682-072f5f5ad051",
+    "model": "iPhone 14 Pro",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "sao-leopoldo",
+    "sold_at": "2026-12-18T16:51:44.600Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/9abc9bc8-82fe-4e33-a18a-ae0f77bba9da/f2b1c776-c81e-40af-9682-072f5f5ad051/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/9abc9bc8-82fe-4e33-a18a-ae0f77bba9da/f2b1c776-c81e-40af-9682-072f5f5ad051/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
