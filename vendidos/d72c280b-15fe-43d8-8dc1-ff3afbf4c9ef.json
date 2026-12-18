@@ -1,0 +1,27 @@
+{
+  "device_id": "d72c280b-15fe-43d8-8dc1-ff3afbf4c9ef",
+  "modelo": "iPhone 11",
+  "loja": "santa-maria",
+  "vendido_em": "2026-12-18T13:19:48.432Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "d72c280b-15fe-43d8-8dc1-ff3afbf4c9ef",
+    "model": "iPhone 11",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "santa-maria",
+    "sold_at": "2026-12-18T13:19:48.432Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/c70fe190-024a-4bfb-b1a4-6b94066d2fc4/d72c280b-15fe-43d8-8dc1-ff3afbf4c9ef/front.jpg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/c70fe190-024a-4bfb-b1a4-6b94066d2fc4/d72c280b-15fe-43d8-8dc1-ff3afbf4c9ef/back.jpg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
