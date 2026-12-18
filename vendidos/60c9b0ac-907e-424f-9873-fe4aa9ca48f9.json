@@ -1,0 +1,39 @@
+{
+  "device_id": "60c9b0ac-907e-424f-9873-fe4aa9ca48f9",
+  "modelo": "iPhone 8",
+  "loja": "caxias-do-sul",
+  "vendido_em": "2026-12-18T15:33:42.068Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "60c9b0ac-907e-424f-9873-fe4aa9ca48f9",
+    "model": "iPhone 8",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "caxias-do-sul",
+    "sold_at": "2026-12-18T15:33:42.068Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/250e58fe-f267-4c42-aa88-fb2046a0b468/60c9b0ac-907e-424f-9873-fe4aa9ca48f9/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/250e58fe-f267-4c42-aa88-fb2046a0b468/60c9b0ac-907e-424f-9873-fe4aa9ca48f9/back.jpeg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/60c9b0ac-907e-424f-9873-fe4aa9ca48f9/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/60c9b0ac-907e-424f-9873-fe4aa9ca48f9/extra_2.jpeg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/60c9b0ac-907e-424f-9873-fe4aa9ca48f9/extra_3.jpeg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
