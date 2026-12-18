@@ -3,7 +3,7 @@
   "modelo": "iPhone 15 Pro Max",
   "loja": "pelotas",
   "vendido_em": "2026-12-18T14:45:15.177Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "2b8e37c8-42f9-4369-9781-02b8cc6b89ef",
     "model": "iPhone 15 Pro Max",
@@ -31,5 +31,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-18T14:45:46+00:00",
+  "foto": "iphone-15-pro-a.jpg"
 }
