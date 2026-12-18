@@ -3,7 +3,7 @@
   "modelo": "iPhone 14 Pro",
   "loja": "sao-leopoldo",
   "vendido_em": "2026-12-18T16:51:44.600Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "f2b1c776-c81e-40af-9682-072f5f5ad051",
     "model": "iPhone 14 Pro",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-18T16:52:22+00:00"
 }
