@@ -1,0 +1,39 @@
+{
+  "device_id": "d2cda69a-06d5-49c4-9097-a83fd2339a48",
+  "modelo": "iPhone 16 Pro",
+  "loja": "trend",
+  "vendido_em": "2026-12-18T16:17:55.697Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "d2cda69a-06d5-49c4-9097-a83fd2339a48",
+    "model": "iPhone 16 Pro",
+    "capacity": "256GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "trend",
+    "sold_at": "2026-12-18T16:17:55.697Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1d36d055-d33c-461e-93d2-eedd2bd30ab9/d2cda69a-06d5-49c4-9097-a83fd2339a48/front.jpg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1d36d055-d33c-461e-93d2-eedd2bd30ab9/d2cda69a-06d5-49c4-9097-a83fd2339a48/back.jpg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/d2cda69a-06d5-49c4-9097-a83fd2339a48/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/d2cda69a-06d5-49c4-9097-a83fd2339a48/extra_2.jpeg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/d2cda69a-06d5-49c4-9097-a83fd2339a48/extra_3.jpeg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
