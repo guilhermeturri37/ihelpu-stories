@@ -1,0 +1,31 @@
+{
+  "device_id": "081d3db7-2177-432d-bbd2-716fe35881e2",
+  "modelo": "iPhone 14",
+  "loja": "canoas",
+  "vendido_em": "2026-12-18T15:57:33.854Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "081d3db7-2177-432d-bbd2-716fe35881e2",
+    "model": "iPhone 14",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "canoas",
+    "sold_at": "2026-12-18T15:57:33.854Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/e2a967bf-4475-4ef3-9599-baedc6fc70b2/081d3db7-2177-432d-bbd2-716fe35881e2/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/e2a967bf-4475-4ef3-9599-baedc6fc70b2/081d3db7-2177-432d-bbd2-716fe35881e2/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/e2a967bf-4475-4ef3-9599-baedc6fc70b2/081d3db7-2177-432d-bbd2-716fe35881e2/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
