@@ -3,7 +3,7 @@
   "modelo": "iPhone 14 Pro Max",
   "loja": "novo-hamburgo",
   "vendido_em": "2026-12-19T15:41:16.352Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "6b3f830d-bf44-4138-b53f-e3b787d276ac",
     "model": "iPhone 14 Pro Max",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-19T15:42:06+00:00",
-  "foto": "iphone-14-pro-max-a.jpg"
+  "em": "2026-12-19T15:42:15+00:00",
+  "foto": "iphone-14-pro-max-a.jpg",
+  "story_id": "18018474201003417"
 }
