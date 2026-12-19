@@ -3,7 +3,7 @@
   "modelo": "iPhone 11",
   "loja": "novo-hamburgo",
   "vendido_em": "2026-12-19T15:27:17.293Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "ba1dc185-623a-4c90-898c-911a0017d772",
     "model": "iPhone 11",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-19T15:27:36+00:00",
-  "foto": "iphone-11-d.jpg"
+  "em": "2026-12-19T15:27:43+00:00",
+  "foto": "iphone-11-d.jpg",
+  "story_id": "18350019403256211"
 }
