@@ -1,0 +1,27 @@
+{
+  "device_id": "640b6b8c-7e8d-4439-bbb1-00fd863bdecb",
+  "modelo": "iPhone 8",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-19T12:53:23.546Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "640b6b8c-7e8d-4439-bbb1-00fd863bdecb",
+    "model": "iPhone 8",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-19T12:53:23.546Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/640b6b8c-7e8d-4439-bbb1-00fd863bdecb/extra_1795870008397_1.jpg",
+        "photo_type": "extra_1795870008397_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/640b6b8c-7e8d-4439-bbb1-00fd863bdecb/extra_1795870008397_2.jpg",
+        "photo_type": "extra_1795870008397_2"
+      }
+    ],
+    "teste": false
+  }
+}
