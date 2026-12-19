@@ -3,7 +3,7 @@
   "modelo": "iPhone XS",
   "loja": "caxias-do-sul",
   "vendido_em": "2026-12-19T14:42:10.638Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "53294e94-8f61-43af-bf29-d881e523c0f7",
     "model": "iPhone XS",
@@ -39,5 +39,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-19T14:42:42+00:00"
 }
