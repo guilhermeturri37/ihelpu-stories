@@ -1,0 +1,39 @@
+{
+  "device_id": "c1003e7b-9018-405c-b840-d25ddaf8aa80",
+  "modelo": "iPhone 14",
+  "loja": "caxias-do-sul",
+  "vendido_em": "2026-12-19T19:22:41.385Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "c1003e7b-9018-405c-b840-d25ddaf8aa80",
+    "model": "iPhone 14",
+    "capacity": "128GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "caxias-do-sul",
+    "sold_at": "2026-12-19T19:22:41.385Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/ee61dc54-ddd6-4b94-826c-a361dc8f927b/c1003e7b-9018-405c-b840-d25ddaf8aa80/front.jpg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/ee61dc54-ddd6-4b94-826c-a361dc8f927b/c1003e7b-9018-405c-b840-d25ddaf8aa80/back.jpg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/c1003e7b-9018-405c-b840-d25ddaf8aa80/extra_1797272872642_1.jpg",
+        "photo_type": "extra_1797272872642_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/c1003e7b-9018-405c-b840-d25ddaf8aa80/extra_1797272872642_2.jpg",
+        "photo_type": "extra_1797272872642_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/c1003e7b-9018-405c-b840-d25ddaf8aa80/extra_1797272872642_3.jpg",
+        "photo_type": "extra_1797272872642_3"
+      }
+    ],
+    "teste": false
+  }
+}
