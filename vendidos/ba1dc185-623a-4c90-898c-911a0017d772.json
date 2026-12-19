@@ -1,0 +1,27 @@
+{
+  "device_id": "ba1dc185-623a-4c90-898c-911a0017d772",
+  "modelo": "iPhone 11",
+  "loja": "novo-hamburgo",
+  "vendido_em": "2026-12-19T15:27:17.293Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "ba1dc185-623a-4c90-898c-911a0017d772",
+    "model": "iPhone 11",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "novo-hamburgo",
+    "sold_at": "2026-12-19T15:27:17.293Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/6696e62d-6503-487e-8735-58aa252d72b0/ba1dc185-623a-4c90-898c-911a0017d772/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/6696e62d-6503-487e-8735-58aa252d72b0/ba1dc185-623a-4c90-898c-911a0017d772/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
