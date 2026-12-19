@@ -3,7 +3,7 @@
   "modelo": "iPhone 14",
   "loja": "caxias-do-sul",
   "vendido_em": "2026-12-19T19:22:41.385Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "c1003e7b-9018-405c-b840-d25ddaf8aa80",
     "model": "iPhone 14",
@@ -35,5 +35,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-19T19:23:08+00:00",
+  "foto": "iphone-14-b.jpg"
 }
