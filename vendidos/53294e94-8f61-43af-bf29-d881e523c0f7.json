@@ -1,0 +1,43 @@
+{
+  "device_id": "53294e94-8f61-43af-bf29-d881e523c0f7",
+  "modelo": "iPhone XS",
+  "loja": "caxias-do-sul",
+  "vendido_em": "2026-12-19T14:42:10.638Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "53294e94-8f61-43af-bf29-d881e523c0f7",
+    "model": "iPhone XS",
+    "capacity": "256GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "caxias-do-sul",
+    "sold_at": "2026-12-19T14:42:10.638Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/537d67be-a99d-43e3-a966-757c2d84a6f4/53294e94-8f61-43af-bf29-d881e523c0f7/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/537d67be-a99d-43e3-a966-757c2d84a6f4/53294e94-8f61-43af-bf29-d881e523c0f7/back.jpeg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/53294e94-8f61-43af-bf29-d881e523c0f7/extra_1795790163742_1.jpg",
+        "photo_type": "extra_1795790163742_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/53294e94-8f61-43af-bf29-d881e523c0f7/extra_1795790163742_2.jpg",
+        "photo_type": "extra_1795790163742_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/53294e94-8f61-43af-bf29-d881e523c0f7/extra_1795790163742_3.jpg",
+        "photo_type": "extra_1795790163742_3"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/53294e94-8f61-43af-bf29-d881e523c0f7/extra_1795790192688_1.jpg",
+        "photo_type": "extra_1795790192688_1"
+      }
+    ],
+    "teste": false
+  }
+}
