@@ -1,0 +1,31 @@
+{
+  "device_id": "eda4a446-d57a-49b1-8f40-ee0b5d3953ad",
+  "modelo": "iPhone 15",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-20T16:28:44.213Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "eda4a446-d57a-49b1-8f40-ee0b5d3953ad",
+    "model": "iPhone 15",
+    "capacity": "256GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-20T16:28:44.213Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/eda4a446-d57a-49b1-8f40-ee0b5d3953ad/extra_1797077111376_1.jpg",
+        "photo_type": "extra_1797077111376_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/eda4a446-d57a-49b1-8f40-ee0b5d3953ad/extra_1797077111376_3.jpg",
+        "photo_type": "extra_1797077111376_3"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/eda4a446-d57a-49b1-8f40-ee0b5d3953ad/extra_1797077176731_1.jpg",
+        "photo_type": "extra_1797077176731_1"
+      }
+    ],
+    "teste": false
+  }
+}
