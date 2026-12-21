@@ -3,7 +3,7 @@
   "modelo": "iPhone 14",
   "loja": "pelotas",
   "vendido_em": "2026-12-21T13:56:12.379Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "d9286e1b-8007-41f9-a0c0-a240c3084cfa",
     "model": "iPhone 14",
@@ -27,5 +27,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-21T13:56:38+00:00",
+  "foto": "iphone-14-a.jpg"
 }
