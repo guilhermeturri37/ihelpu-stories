@@ -3,7 +3,7 @@
   "modelo": "iPhone 15 Pro",
   "loja": "caxias-do-sul",
   "vendido_em": "2026-12-21T14:48:38.666Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "758fad13-bff7-4ad8-a8b6-fcb59d2ecda5",
     "model": "iPhone 15 Pro",
@@ -31,5 +31,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-21T14:49:27+00:00",
+  "foto": "iphone-15-pro-b.jpg"
 }
