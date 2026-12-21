@@ -2583,10 +2583,9 @@
     {
       "device_id": "8631e33a-7620-4f7a-8988-b39a9cefb7f4",
       "modelo": "iPhone 11",
-      "story_id": null,
-      "em": "2026-12-21T13:05:30+00:00",
+      "story_id": "18120099101153875",
+      "em": "2026-12-21T13:05:36+00:00",
       "horario": 10,
-      "estado": "publicando",
       "foto": "iphone-11-a.jpg"
     }
   ]
