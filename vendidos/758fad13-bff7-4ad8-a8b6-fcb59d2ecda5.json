@@ -1,0 +1,35 @@
+{
+  "device_id": "758fad13-bff7-4ad8-a8b6-fcb59d2ecda5",
+  "modelo": "iPhone 15 Pro",
+  "loja": "caxias-do-sul",
+  "vendido_em": "2026-12-21T14:48:38.666Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "758fad13-bff7-4ad8-a8b6-fcb59d2ecda5",
+    "model": "iPhone 15 Pro",
+    "capacity": "256GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "caxias-do-sul",
+    "sold_at": "2026-12-21T14:48:38.666Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/758fad13-bff7-4ad8-a8b6-fcb59d2ecda5/front.jpg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/758fad13-bff7-4ad8-a8b6-fcb59d2ecda5/back.jpg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/758fad13-bff7-4ad8-a8b6-fcb59d2ecda5/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/758fad13-bff7-4ad8-a8b6-fcb59d2ecda5/extra_2.jpg",
+        "photo_type": "extra_2"
+      }
+    ],
+    "teste": false
+  }
+}
