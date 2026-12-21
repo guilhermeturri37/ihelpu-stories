@@ -1,0 +1,31 @@
+{
+  "device_id": "dc729b81-1bb0-4b4a-9629-16ce61ec1eca",
+  "modelo": "iPhone 14",
+  "loja": "zona-norte",
+  "vendido_em": "2026-12-21T16:50:45.629Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "dc729b81-1bb0-4b4a-9629-16ce61ec1eca",
+    "model": "iPhone 14",
+    "capacity": "128GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-12-21T16:50:45.629Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/dc729b81-1bb0-4b4a-9629-16ce61ec1eca/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/dc729b81-1bb0-4b4a-9629-16ce61ec1eca/extra_2.jpeg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/dc729b81-1bb0-4b4a-9629-16ce61ec1eca/extra_3.jpeg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
