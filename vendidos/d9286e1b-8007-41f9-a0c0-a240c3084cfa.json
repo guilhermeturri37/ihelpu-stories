@@ -1,0 +1,31 @@
+{
+  "device_id": "d9286e1b-8007-41f9-a0c0-a240c3084cfa",
+  "modelo": "iPhone 14",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-21T13:56:12.379Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "d9286e1b-8007-41f9-a0c0-a240c3084cfa",
+    "model": "iPhone 14",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-21T13:56:12.379Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/d9286e1b-8007-41f9-a0c0-a240c3084cfa/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/d9286e1b-8007-41f9-a0c0-a240c3084cfa/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/d9286e1b-8007-41f9-a0c0-a240c3084cfa/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
