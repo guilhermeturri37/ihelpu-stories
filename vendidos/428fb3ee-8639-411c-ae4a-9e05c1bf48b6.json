@@ -3,7 +3,7 @@
   "modelo": "iPhone 15 Pro Max",
   "loja": "zona-norte",
   "vendido_em": "2026-12-21T21:23:58.940Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "428fb3ee-8639-411c-ae4a-9e05c1bf48b6",
     "model": "iPhone 15 Pro Max",
@@ -28,6 +28,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-21T21:24:17+00:00",
-  "foto": "iphone-15-pro-a.jpg"
+  "em": "2026-12-21T21:24:26+00:00",
+  "foto": "iphone-15-pro-a.jpg",
+  "story_id": "17888461182528586"
 }
