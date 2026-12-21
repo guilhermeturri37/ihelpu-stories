@@ -1,0 +1,31 @@
+{
+  "device_id": "fd0ab2e5-c700-467e-a12e-573195c1d8d9",
+  "modelo": "iPhone 14 Pro Max",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-21T20:10:52.751Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "fd0ab2e5-c700-467e-a12e-573195c1d8d9",
+    "model": "iPhone 14 Pro Max",
+    "capacity": "512GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-21T20:10:52.751Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/fd0ab2e5-c700-467e-a12e-573195c1d8d9/extra_1797516517600_1.jpg",
+        "photo_type": "extra_1797516517600_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/fd0ab2e5-c700-467e-a12e-573195c1d8d9/extra_1797516517600_2.jpg",
+        "photo_type": "extra_1797516517600_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/fd0ab2e5-c700-467e-a12e-573195c1d8d9/extra_1797516517600_3.jpg",
+        "photo_type": "extra_1797516517600_3"
+      }
+    ],
+    "teste": false
+  }
+}
