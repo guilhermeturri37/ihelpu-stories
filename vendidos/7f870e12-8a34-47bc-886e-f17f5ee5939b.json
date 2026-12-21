@@ -3,7 +3,7 @@
   "modelo": "iPhone 8",
   "loja": "pelotas",
   "vendido_em": "2026-12-21T19:29:33.329Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "7f870e12-8a34-47bc-886e-f17f5ee5939b",
     "model": "iPhone 8",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-21T19:30:08+00:00"
 }
