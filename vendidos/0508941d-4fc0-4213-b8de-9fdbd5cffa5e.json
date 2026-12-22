@@ -3,7 +3,7 @@
   "modelo": "iPhone 16e",
   "loja": "caxias-do-sul",
   "vendido_em": "2026-12-22T17:14:54.835Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "0508941d-4fc0-4213-b8de-9fdbd5cffa5e",
     "model": "iPhone 16e",
@@ -27,5 +27,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-22T17:15:27+00:00"
 }
