@@ -3,7 +3,7 @@
   "modelo": "iPhone 14",
   "loja": "sao-leopoldo",
   "vendido_em": "2026-12-22T20:57:39.743Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "e73e82d9-096b-4dc5-b877-e46a7cc2ccb1",
     "model": "iPhone 14",
@@ -23,5 +23,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-22T20:58:01+00:00",
+  "foto": "iphone-14-a.jpg"
 }
