@@ -3,7 +3,7 @@
   "modelo": "iPhone 12 mini",
   "loja": "novo-hamburgo",
   "vendido_em": "2026-12-22T16:30:40.181Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "92368668-79b3-4adc-bd3c-f28fc5ea6916",
     "model": "iPhone 12 mini",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-22T16:31:12+00:00",
-  "foto": "iphone-12-mini-a.jpg"
+  "em": "2026-12-22T16:31:24+00:00",
+  "foto": "iphone-12-mini-a.jpg",
+  "story_id": "18087530690375956"
 }
