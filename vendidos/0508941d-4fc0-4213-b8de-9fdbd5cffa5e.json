@@ -1,0 +1,31 @@
+{
+  "device_id": "0508941d-4fc0-4213-b8de-9fdbd5cffa5e",
+  "modelo": "iPhone 16e",
+  "loja": "caxias-do-sul",
+  "vendido_em": "2026-12-22T17:14:54.835Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "0508941d-4fc0-4213-b8de-9fdbd5cffa5e",
+    "model": "iPhone 16e",
+    "capacity": "128GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "caxias-do-sul",
+    "sold_at": "2026-12-22T17:14:54.835Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/9abc9bc8-82fe-4e33-a18a-ae0f77bba9da/0508941d-4fc0-4213-b8de-9fdbd5cffa5e/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/9abc9bc8-82fe-4e33-a18a-ae0f77bba9da/0508941d-4fc0-4213-b8de-9fdbd5cffa5e/back.jpeg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/0508941d-4fc0-4213-b8de-9fdbd5cffa5e/extra_1.jpeg",
+        "photo_type": "extra_1"
+      }
+    ],
+    "teste": false
+  }
+}
