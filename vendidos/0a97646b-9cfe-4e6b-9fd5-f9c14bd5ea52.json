@@ -1,0 +1,27 @@
+{
+  "device_id": "0a97646b-9cfe-4e6b-9fd5-f9c14bd5ea52",
+  "modelo": "iPhone 11 Pro Max",
+  "loja": "zona-norte",
+  "vendido_em": "2026-12-22T16:38:02.179Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "0a97646b-9cfe-4e6b-9fd5-f9c14bd5ea52",
+    "model": "iPhone 11 Pro Max",
+    "capacity": "256GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-12-22T16:38:02.179Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/f3a90d3f-beb7-4daf-b8d5-4fa49a35b3a7/0a97646b-9cfe-4e6b-9fd5-f9c14bd5ea52/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/f3a90d3f-beb7-4daf-b8d5-4fa49a35b3a7/0a97646b-9cfe-4e6b-9fd5-f9c14bd5ea52/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
