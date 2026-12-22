@@ -3,7 +3,7 @@
   "modelo": "iPhone 8",
   "loja": "sao-leopoldo",
   "vendido_em": "2026-12-22T13:26:12.225Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "49140e53-bb5c-4d1d-9b3f-b334f75fb03b",
     "model": "iPhone 8",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-22T13:27:02+00:00"
 }
