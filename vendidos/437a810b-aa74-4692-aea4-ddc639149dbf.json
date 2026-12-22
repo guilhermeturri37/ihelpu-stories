@@ -1,0 +1,35 @@
+{
+  "device_id": "437a810b-aa74-4692-aea4-ddc639149dbf",
+  "modelo": "iPhone 14",
+  "loja": "zona-norte",
+  "vendido_em": "2026-12-22T21:29:16.670Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "437a810b-aa74-4692-aea4-ddc639149dbf",
+    "model": "iPhone 14",
+    "capacity": "512GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-12-22T21:29:16.670Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/4fcd5e5c-6c14-4ab9-adbb-b1529e663449/437a810b-aa74-4692-aea4-ddc639149dbf/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/4fcd5e5c-6c14-4ab9-adbb-b1529e663449/437a810b-aa74-4692-aea4-ddc639149dbf/back.jpeg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/437a810b-aa74-4692-aea4-ddc639149dbf/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/8e889277-aad5-4b36-aaa3-6a0fce26907b/437a810b-aa74-4692-aea4-ddc639149dbf/extra_2.jpeg",
+        "photo_type": "extra_2"
+      }
+    ],
+    "teste": false
+  }
+}
