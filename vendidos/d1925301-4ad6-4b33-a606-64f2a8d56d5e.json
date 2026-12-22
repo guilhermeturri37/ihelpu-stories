@@ -1,0 +1,31 @@
+{
+  "device_id": "d1925301-4ad6-4b33-a606-64f2a8d56d5e",
+  "modelo": "iPhone XS",
+  "loja": "zona-sul",
+  "vendido_em": "2026-12-22T15:10:43.692Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "d1925301-4ad6-4b33-a606-64f2a8d56d5e",
+    "model": "iPhone XS",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "zona-sul",
+    "sold_at": "2026-12-22T15:10:43.692Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/d1925301-4ad6-4b33-a606-64f2a8d56d5e/extra_1796301836274_1.jpeg",
+        "photo_type": "extra_1796301836274_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/d1925301-4ad6-4b33-a606-64f2a8d56d5e/extra_1796301836274_2.jpeg",
+        "photo_type": "extra_1796301836274_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/31d2549e-34db-45c0-bff2-dd9e111aa37b/d1925301-4ad6-4b33-a606-64f2a8d56d5e/extra_1796301836274_3.jpeg",
+        "photo_type": "extra_1796301836274_3"
+      }
+    ],
+    "teste": false
+  }
+}
