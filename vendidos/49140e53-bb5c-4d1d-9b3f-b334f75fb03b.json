@@ -1,0 +1,27 @@
+{
+  "device_id": "49140e53-bb5c-4d1d-9b3f-b334f75fb03b",
+  "modelo": "iPhone 8",
+  "loja": "sao-leopoldo",
+  "vendido_em": "2026-12-22T13:26:12.225Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "49140e53-bb5c-4d1d-9b3f-b334f75fb03b",
+    "model": "iPhone 8",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "sao-leopoldo",
+    "sold_at": "2026-12-22T13:26:12.225Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a57d5dfd-2f07-4dac-93be-876f00e5c637/49140e53-bb5c-4d1d-9b3f-b334f75fb03b/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/a57d5dfd-2f07-4dac-93be-876f00e5c637/49140e53-bb5c-4d1d-9b3f-b334f75fb03b/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
