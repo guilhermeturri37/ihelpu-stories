@@ -1,0 +1,27 @@
+{
+  "device_id": "982beabd-a851-4095-bab3-3032dd0bef57",
+  "modelo": "iPhone 16 Pro",
+  "loja": "novo-hamburgo",
+  "vendido_em": "2026-12-22T15:36:08.509Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "982beabd-a851-4095-bab3-3032dd0bef57",
+    "model": "iPhone 16 Pro",
+    "capacity": "256GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "novo-hamburgo",
+    "sold_at": "2026-12-22T15:36:08.509Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/7a1ac969-5aa6-4176-8f8d-18f433f1bb0c/982beabd-a851-4095-bab3-3032dd0bef57/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/7a1ac969-5aa6-4176-8f8d-18f433f1bb0c/982beabd-a851-4095-bab3-3032dd0bef57/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
