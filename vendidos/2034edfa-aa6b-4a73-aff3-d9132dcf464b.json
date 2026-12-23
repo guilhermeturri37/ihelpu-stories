@@ -1,0 +1,27 @@
+{
+  "device_id": "2034edfa-aa6b-4a73-aff3-d9132dcf464b",
+  "modelo": "iPhone XR",
+  "loja": "novo-hamburgo",
+  "vendido_em": "2026-12-23T14:35:57.920Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "2034edfa-aa6b-4a73-aff3-d9132dcf464b",
+    "model": "iPhone XR",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "novo-hamburgo",
+    "sold_at": "2026-12-23T14:35:57.920Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/7c787893-ee80-4628-ba86-d8693adbbccd/2034edfa-aa6b-4a73-aff3-d9132dcf464b/extra_1.jpeg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/7c787893-ee80-4628-ba86-d8693adbbccd/2034edfa-aa6b-4a73-aff3-d9132dcf464b/extra_2.jpeg",
+        "photo_type": "extra_2"
+      }
+    ],
+    "teste": false
+  }
+}
