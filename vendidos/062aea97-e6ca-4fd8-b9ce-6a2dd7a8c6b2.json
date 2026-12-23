@@ -3,7 +3,7 @@
   "modelo": "iPhone 14 Pro",
   "loja": "trend",
   "vendido_em": "2026-12-23T18:29:56.279Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "062aea97-e6ca-4fd8-b9ce-6a2dd7a8c6b2",
     "model": "iPhone 14 Pro",
@@ -23,5 +23,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-23T18:30:22+00:00"
 }
