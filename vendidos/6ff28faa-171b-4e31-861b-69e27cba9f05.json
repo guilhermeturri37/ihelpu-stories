@@ -3,7 +3,7 @@
   "modelo": "iPhone 14 Plus",
   "loja": "pelotas",
   "vendido_em": "2026-12-23T20:29:44.707Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "6ff28faa-171b-4e31-861b-69e27cba9f05",
     "model": "iPhone 14 Plus",
@@ -27,5 +27,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-23T20:30:13+00:00",
+  "foto": "iphone-14-plus-b.jpg"
 }
