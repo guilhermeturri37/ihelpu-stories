@@ -3,7 +3,7 @@
   "modelo": "iPhone 11 Pro Max",
   "loja": "trend",
   "vendido_em": "2026-12-23T19:20:23.540Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "a5ed86d7-769f-431c-a8ee-15151356a1c3",
     "model": "iPhone 11 Pro Max",
@@ -27,5 +27,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-23T19:20:48+00:00"
 }
