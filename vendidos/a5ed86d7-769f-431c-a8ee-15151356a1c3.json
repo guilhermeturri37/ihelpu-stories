@@ -1,0 +1,31 @@
+{
+  "device_id": "a5ed86d7-769f-431c-a8ee-15151356a1c3",
+  "modelo": "iPhone 11 Pro Max",
+  "loja": "trend",
+  "vendido_em": "2026-12-23T19:20:23.540Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "a5ed86d7-769f-431c-a8ee-15151356a1c3",
+    "model": "iPhone 11 Pro Max",
+    "capacity": "64GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "trend",
+    "sold_at": "2026-12-23T19:20:23.540Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/4b0b76a8-656c-4182-95f5-84effa1d27be/a5ed86d7-769f-431c-a8ee-15151356a1c3/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/4b0b76a8-656c-4182-95f5-84effa1d27be/a5ed86d7-769f-431c-a8ee-15151356a1c3/back.jpeg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/a5ed86d7-769f-431c-a8ee-15151356a1c3/extra_1.jpeg",
+        "photo_type": "extra_1"
+      }
+    ],
+    "teste": false
+  }
+}
