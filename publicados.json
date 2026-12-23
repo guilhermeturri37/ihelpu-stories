@@ -2635,10 +2635,9 @@
     {
       "device_id": "ae8477b9-7c5f-4765-96b1-39b6ea29573b",
       "modelo": "iPhone 13 Pro Max",
-      "story_id": null,
-      "em": "2026-12-23T15:00:33+00:00",
-      "horario": 12,
-      "estado": "publicando"
+      "story_id": "17961983028318914",
+      "em": "2026-12-23T15:00:39+00:00",
+      "horario": 12
     }
   ]
 }
