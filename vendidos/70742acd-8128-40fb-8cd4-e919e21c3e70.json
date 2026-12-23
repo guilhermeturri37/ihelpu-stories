@@ -1,0 +1,39 @@
+{
+  "device_id": "70742acd-8128-40fb-8cd4-e919e21c3e70",
+  "modelo": "iPhone 18 Pro Max",
+  "loja": "caxias-do-sul",
+  "vendido_em": "2026-12-23T13:42:38.656Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "70742acd-8128-40fb-8cd4-e919e21c3e70",
+    "model": "iPhone 18 Pro Max",
+    "capacity": "256GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "caxias-do-sul",
+    "sold_at": "2026-12-23T13:42:38.656Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/9abc9bc8-82fe-4e33-a18a-ae0f77bba9da/70742acd-8128-40fb-8cd4-e919e21c3e70/front.jpg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/9abc9bc8-82fe-4e33-a18a-ae0f77bba9da/70742acd-8128-40fb-8cd4-e919e21c3e70/back.jpg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/70742acd-8128-40fb-8cd4-e919e21c3e70/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/70742acd-8128-40fb-8cd4-e919e21c3e70/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/1e5ede64-9814-428e-b1ef-7775ec1c2cb6/70742acd-8128-40fb-8cd4-e919e21c3e70/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
