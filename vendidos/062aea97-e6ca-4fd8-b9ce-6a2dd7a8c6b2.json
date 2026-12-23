@@ -1,0 +1,27 @@
+{
+  "device_id": "062aea97-e6ca-4fd8-b9ce-6a2dd7a8c6b2",
+  "modelo": "iPhone 14 Pro",
+  "loja": "trend",
+  "vendido_em": "2026-12-23T18:29:56.279Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "062aea97-e6ca-4fd8-b9ce-6a2dd7a8c6b2",
+    "model": "iPhone 14 Pro",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "trend",
+    "sold_at": "2026-12-23T18:29:56.279Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/062aea97-e6ca-4fd8-b9ce-6a2dd7a8c6b2/extra_1797608339249_1.jpg",
+        "photo_type": "extra_1797608339249_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/b60d56f8-42a2-4a70-827f-5a66d3090743/062aea97-e6ca-4fd8-b9ce-6a2dd7a8c6b2/extra_1797608339249_2.jpg",
+        "photo_type": "extra_1797608339249_2"
+      }
+    ],
+    "teste": false
+  }
+}
