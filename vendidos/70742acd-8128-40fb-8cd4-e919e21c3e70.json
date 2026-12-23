@@ -3,7 +3,7 @@
   "modelo": "iPhone 18 Pro Max",
   "loja": "caxias-do-sul",
   "vendido_em": "2026-12-23T13:42:38.656Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "70742acd-8128-40fb-8cd4-e919e21c3e70",
     "model": "iPhone 18 Pro Max",
@@ -35,5 +35,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-23T13:43:17+00:00"
 }
