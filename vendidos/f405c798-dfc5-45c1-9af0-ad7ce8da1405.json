@@ -3,7 +3,7 @@
   "modelo": "iPhone 14",
   "loja": "novo-hamburgo",
   "vendido_em": "2026-12-24T17:04:47.794Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "f405c798-dfc5-45c1-9af0-ad7ce8da1405",
     "model": "iPhone 14",
@@ -23,5 +23,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-24T17:05:26+00:00",
+  "foto": "iphone-14-b.jpg"
 }
