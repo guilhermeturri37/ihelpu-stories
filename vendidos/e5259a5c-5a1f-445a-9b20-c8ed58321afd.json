@@ -3,7 +3,7 @@
   "modelo": "iPhone 15",
   "loja": "pelotas",
   "vendido_em": "2026-12-24T17:05:04.201Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "e5259a5c-5a1f-445a-9b20-c8ed58321afd",
     "model": "iPhone 15",
@@ -19,5 +19,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-24T17:05:50+00:00",
+  "foto": "iphone-15-b.jpg"
 }
