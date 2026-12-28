@@ -2717,6 +2717,15 @@
       "em": "2026-12-28T11:04:50+00:00",
       "horario": 8,
       "foto": "iphone-15-b.jpg"
+    },
+    {
+      "device_id": "c6e54947-32f2-4d8b-a3ba-c264538f55c7",
+      "modelo": "iPhone 13",
+      "story_id": null,
+      "em": "2026-12-28T13:05:31+00:00",
+      "horario": 10,
+      "estado": "publicando",
+      "foto": "iphone-13-c.jpg"
     }
   ]
 }
