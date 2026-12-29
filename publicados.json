@@ -2739,6 +2739,15 @@
       "story_id": "18002783922024288",
       "em": "2026-12-29T11:05:54+00:00",
       "horario": 8
+    },
+    {
+      "device_id": "481953e5-3dde-4d61-85e2-1c6320448a16",
+      "modelo": "iPhone 12",
+      "story_id": null,
+      "em": "2026-12-29T13:01:27+00:00",
+      "horario": 10,
+      "estado": "publicando",
+      "foto": "iphone-12-j.jpg"
     }
   ]
 }
