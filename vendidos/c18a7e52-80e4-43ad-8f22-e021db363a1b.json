@@ -3,7 +3,7 @@
   "modelo": "iPhone 14 Pro Max",
   "loja": "trend",
   "vendido_em": "2026-12-29T15:48:18.833Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "c18a7e52-80e4-43ad-8f22-e021db363a1b",
     "model": "iPhone 14 Pro Max",
@@ -23,5 +23,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-29T15:48:38+00:00",
+  "foto": "iphone-14-pro-max-a.jpg"
 }
