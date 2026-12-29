@@ -3,7 +3,7 @@
   "modelo": "iPhone 13",
   "loja": "zona-norte",
   "vendido_em": "2026-12-29T21:07:48.913Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "2c2b3d6c-62af-48d8-a264-21f2cbcab1ce",
     "model": "iPhone 13",
@@ -23,5 +23,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-29T21:08:43+00:00",
+  "foto": "iphone-13-e.jpg"
 }
