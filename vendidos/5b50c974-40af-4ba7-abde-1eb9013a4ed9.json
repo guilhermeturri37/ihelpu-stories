@@ -1,0 +1,27 @@
+{
+  "device_id": "5b50c974-40af-4ba7-abde-1eb9013a4ed9",
+  "modelo": "iPhone 13",
+  "loja": "novo-hamburgo",
+  "vendido_em": "2026-12-29T19:04:59.133Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "5b50c974-40af-4ba7-abde-1eb9013a4ed9",
+    "model": "iPhone 13",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "novo-hamburgo",
+    "sold_at": "2026-12-29T19:04:59.133Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/36f11b77-f3b3-4da4-8bde-170a15447ff1/5b50c974-40af-4ba7-abde-1eb9013a4ed9/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/36f11b77-f3b3-4da4-8bde-170a15447ff1/5b50c974-40af-4ba7-abde-1eb9013a4ed9/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
