@@ -3,7 +3,7 @@
   "modelo": "iPhone 13",
   "loja": "novo-hamburgo",
   "vendido_em": "2026-12-29T20:03:26.108Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "a3c438e7-68f1-4f60-9861-b83d7929271f",
     "model": "iPhone 13",
@@ -23,5 +23,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-29T20:03:46+00:00",
+  "foto": "iphone-13-d.jpg"
 }
