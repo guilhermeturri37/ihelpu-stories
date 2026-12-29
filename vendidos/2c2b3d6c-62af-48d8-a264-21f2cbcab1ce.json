@@ -1,0 +1,27 @@
+{
+  "device_id": "2c2b3d6c-62af-48d8-a264-21f2cbcab1ce",
+  "modelo": "iPhone 13",
+  "loja": "zona-norte",
+  "vendido_em": "2026-12-29T21:07:48.913Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "2c2b3d6c-62af-48d8-a264-21f2cbcab1ce",
+    "model": "iPhone 13",
+    "capacity": "128GB",
+    "aesthetic_condition": "como_novo",
+    "category": "iphone",
+    "preferred_store": "zona-norte",
+    "sold_at": "2026-12-29T21:07:48.913Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/93a233a3-c241-4c51-93c7-dbefe1e7529d/2c2b3d6c-62af-48d8-a264-21f2cbcab1ce/front.jpeg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/93a233a3-c241-4c51-93c7-dbefe1e7529d/2c2b3d6c-62af-48d8-a264-21f2cbcab1ce/back.jpeg",
+        "photo_type": "back"
+      }
+    ],
+    "teste": false
+  }
+}
