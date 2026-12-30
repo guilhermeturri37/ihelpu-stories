@@ -3,7 +3,7 @@
   "modelo": "iPhone 13",
   "loja": "canoas",
   "vendido_em": "2026-12-30T19:02:47.208Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "c6e54947-32f2-4d8b-a3ba-c264538f55c7",
     "model": "iPhone 13",
@@ -35,5 +35,7 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-30T19:03:08+00:00",
+  "foto": "iphone-13-a.jpg"
 }
