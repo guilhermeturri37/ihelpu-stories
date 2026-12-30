@@ -1,0 +1,31 @@
+{
+  "device_id": "33770123-ac58-4bf8-aacf-af008f74f1c5",
+  "modelo": "iPhone 13",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-30T14:37:07.811Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "33770123-ac58-4bf8-aacf-af008f74f1c5",
+    "model": "iPhone 13",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-30T14:37:07.811Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/33770123-ac58-4bf8-aacf-af008f74f1c5/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/33770123-ac58-4bf8-aacf-af008f74f1c5/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/33770123-ac58-4bf8-aacf-af008f74f1c5/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
