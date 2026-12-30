@@ -2754,6 +2754,15 @@
       "story_id": "18167765026500808",
       "em": "2026-12-29T15:14:57+00:00",
       "horario": 12
+    },
+    {
+      "device_id": "f40d5efc-4aff-4389-85a0-e06119509c09",
+      "modelo": "iPhone 17 Pro Max",
+      "story_id": null,
+      "em": "2026-12-30T11:05:27+00:00",
+      "horario": 8,
+      "estado": "publicando",
+      "foto": "iphone-17-pro-max-b.jpg"
     }
   ]
 }
