@@ -3,7 +3,7 @@
   "modelo": "iPhone 13",
   "loja": "sao-leopoldo",
   "vendido_em": "2026-12-30T19:09:06.987Z",
-  "estado": "publicando",
+  "estado": "publicado",
   "aparelho": {
     "id": "2cc7fe86-ba4e-4efc-80d5-e4feef58af48",
     "model": "iPhone 13",
@@ -24,6 +24,7 @@
     ],
     "teste": false
   },
-  "em": "2026-12-30T19:09:38+00:00",
-  "foto": "iphone-13-b.jpg"
+  "em": "2026-12-30T19:09:47+00:00",
+  "foto": "iphone-13-b.jpg",
+  "story_id": "18664583602047228"
 }
