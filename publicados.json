@@ -2762,6 +2762,15 @@
       "em": "2026-12-30T11:05:34+00:00",
       "horario": 8,
       "foto": "iphone-17-pro-max-b.jpg"
+    },
+    {
+      "device_id": "806c371f-a2cd-4c66-b518-7ba05e0c300b",
+      "modelo": "iPhone 11",
+      "story_id": null,
+      "em": "2026-12-30T13:05:28+00:00",
+      "horario": 10,
+      "estado": "publicando",
+      "foto": "iphone-11-e.jpg"
     }
   ]
 }
