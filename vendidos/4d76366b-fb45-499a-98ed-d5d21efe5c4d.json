@@ -3,7 +3,7 @@
   "modelo": "iPhone 13 Pro Max",
   "loja": "pelotas",
   "vendido_em": "2026-12-30T23:00:52.081Z",
-  "estado": "pendente",
+  "estado": "publicando",
   "aparelho": {
     "id": "4d76366b-fb45-499a-98ed-d5d21efe5c4d",
     "model": "iPhone 13 Pro Max",
@@ -35,5 +35,6 @@
       }
     ],
     "teste": false
-  }
+  },
+  "em": "2026-12-30T23:01:16+00:00"
 }
