@@ -1,0 +1,39 @@
+{
+  "device_id": "4d76366b-fb45-499a-98ed-d5d21efe5c4d",
+  "modelo": "iPhone 13 Pro Max",
+  "loja": "pelotas",
+  "vendido_em": "2026-12-30T23:00:52.081Z",
+  "estado": "pendente",
+  "aparelho": {
+    "id": "4d76366b-fb45-499a-98ed-d5d21efe5c4d",
+    "model": "iPhone 13 Pro Max",
+    "capacity": "128GB",
+    "aesthetic_condition": "excelente",
+    "category": "iphone",
+    "preferred_store": "pelotas",
+    "sold_at": "2026-12-30T23:00:52.081Z",
+    "photos": [
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/4d76366b-fb45-499a-98ed-d5d21efe5c4d/front.jpg",
+        "photo_type": "front"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/4d76366b-fb45-499a-98ed-d5d21efe5c4d/back.jpg",
+        "photo_type": "back"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/4d76366b-fb45-499a-98ed-d5d21efe5c4d/extra_1.jpg",
+        "photo_type": "extra_1"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/4d76366b-fb45-499a-98ed-d5d21efe5c4d/extra_2.jpg",
+        "photo_type": "extra_2"
+      },
+      {
+        "photo_url": "https://tegdgtovwhbhsrbkxvog.supabase.co/storage/v1/object/public/device-photos/28e9cf21-c5b1-406d-90e0-45870a906bdb/4d76366b-fb45-499a-98ed-d5d21efe5c4d/extra_3.jpg",
+        "photo_type": "extra_3"
+      }
+    ],
+    "teste": false
+  }
+}
