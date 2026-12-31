@@ -2782,10 +2782,9 @@
     {
       "device_id": "bbc8c41a-3161-438e-b766-11fccac6bc80",
       "modelo": "iPhone 13",
-      "story_id": null,
-      "em": "2026-12-31T11:05:19+00:00",
+      "story_id": "17961142047313850",
+      "em": "2026-12-31T11:05:26+00:00",
       "horario": 8,
-      "estado": "publicando",
       "foto": "iphone-13-d.jpg"
     }
   ]
