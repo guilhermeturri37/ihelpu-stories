@@ -2822,10 +2822,9 @@
     {
       "device_id": "c384e89f-ef16-4b7d-a559-6adbba959d8e",
       "modelo": "iPhone 14 Pro Max",
-      "story_id": null,
-      "em": "2027-01-01T15:05:17+00:00",
+      "story_id": "17918345541576337",
+      "em": "2027-01-01T15:05:27+00:00",
       "horario": 12,
-      "estado": "publicando",
       "foto": "iphone-14-pro-max-a.jpg"
     }
   ]
