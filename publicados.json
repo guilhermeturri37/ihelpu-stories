@@ -2837,10 +2837,9 @@
     {
       "device_id": "2877dd5c-eff9-45a9-a848-0ca407793583",
       "modelo": "iPhone 12 Pro",
-      "story_id": null,
-      "em": "2027-01-02T13:05:18+00:00",
+      "story_id": "18149295226523821",
+      "em": "2027-01-02T13:05:24+00:00",
       "horario": 10,
-      "estado": "publicando",
       "foto": "iphone-12-pro-a.jpg"
     }
   ]
