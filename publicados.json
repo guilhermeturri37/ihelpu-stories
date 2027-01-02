@@ -2826,6 +2826,14 @@
       "em": "2027-01-01T15:05:27+00:00",
       "horario": 12,
       "foto": "iphone-14-pro-max-a.jpg"
+    },
+    {
+      "device_id": "e59a5f73-2849-4ccc-84f8-60df0d9efb94",
+      "modelo": "iPhone 14 Pro",
+      "story_id": null,
+      "em": "2027-01-02T11:04:45+00:00",
+      "horario": 8,
+      "estado": "publicando"
     }
   ]
 }
